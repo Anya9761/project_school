@@ -1,0 +1,153 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ class_obj.parallel.level }}{{ class_obj.letter }} класс - Электронная школа{% endblock %}
+
+{% block content %}
+<div class="class-header">
+    <a href="{% url 'index' %}" class="back-link">← Назад к списку</a>
+    
+    <div class="class-info">
+        <h1>{{ class_obj.parallel.level }}{{ class_obj.letter }} класс</h1>
+        <div class="class-details">
+            <p><strong>📚 Параллель:</strong> {{ class_obj.parallel.level }} класс</p>
+            <p><strong>🎯 Специализация:</strong> {{ class_obj.get_specialization_display }}</p>
+            <p><strong>👨‍🎓 Всего учеников:</strong> {{ total_students }}</p>
+            <p><strong>📊 Средний балл класса:</strong> 
+                <span class="average-score">{{ average_class_score }}</span>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="students-section">
+    <h2>👨‍🎓 Список учеников</h2>
+    
+    {% if students %}
+        <div class="students-grid">
+            {% for student in students %}
+            <div class="student-card">
+                <a href="{% url 'student_detail' student.id %}" class="student-link">
+                    <div class="student-avatar">
+                        📖
+                    </div>
+                    <div class="student-name">
+                        {{ student.last_name }} {{ student.first_name }}
+                        <span class="student-score">{{ student.average_score }}</span>
+                    </div>
+                    <div class="student-info-mini">
+                        <small>{{ student.birth_date|date:"d.m.Y" }}</small>
+                    </div>
+                </a>
+            </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <div class="no-students">
+            <p>😢 В классе пока нет учеников.</p>
+        </div>
+    {% endif %}
+</div>
+
+<style>
+    .class-header {
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 30px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .back-link {
+        display: inline-block;
+        margin-bottom: 20px;
+        color: #667eea;
+        text-decoration: none;
+    }
+    
+    .class-info h1 {
+        margin: 0 0 15px 0;
+        color: #2c3e50;
+    }
+    
+    .class-details {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 10px;
+    }
+    
+    .class-details p {
+        margin: 5px 0;
+        color: #555;
+    }
+    
+    .average-score {
+        font-size: 1.3em;
+        font-weight: bold;
+        color: #27ae60;
+    }
+    
+    .students-section h2 {
+        margin-bottom: 20px;
+        color: #2c3e50;
+    }
+    
+    .students-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 15px;
+    }
+    
+    .student-card {
+        background: white;
+        border-radius: 12px;
+        padding: 15px;
+        text-align: center;
+        transition: transform 0.2s, box-shadow 0.2s;
+        cursor: pointer;
+    }
+    
+    .student-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    }
+    
+    .student-link {
+        text-decoration: none;
+        color: #2c3e50;
+        display: block;
+    }
+    
+    .student-avatar {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+    
+    .student-name {
+        font-weight: bold;
+        font-size: 1.1em;
+        margin-bottom: 5px;
+    }
+    
+    .student-score {
+        display: inline-block;
+        background: #27ae60;
+        color: white;
+        border-radius: 20px;
+        padding: 2px 8px;
+        font-size: 0.8em;
+        margin-left: 5px;
+    }
+    
+    .student-info-mini {
+        color: #999;
+        font-size: 0.8em;
+    }
+    
+    .no-students {
+        text-align: center;
+        padding: 40px;
+        background: white;
+        border-radius: 15px;
+    }
+</style>
+{% endblock %}

@@ -1,0 +1,282 @@
+{% extends 'base.html' %}
+
+{% block title %}Главная - Электронная школа{% endblock %}
+
+{% block content %}
+<div class="stats">
+    <div class="stat-card">
+        <h3>👨‍🎓 Всего учеников</h3>
+        <p>{{ total_students }}</p>
+    </div>
+    <div class="stat-card">
+        <h3>🏫 Всего классов</h3>
+        <p>{{ total_classes }}</p>
+    </div>
+    <div class="stat-card">
+        <h3>📚 Параллелей</h3>
+        <p>{{ parallels|length }}</p>
+    </div>
+</div>
+
+<div class="card">
+    <h2>📖 Наши классы</h2>
+    {% for parallel in parallels %}
+        <h3>{{ parallel.level }} класс</h3>
+        {% if parallel.classes.all %}
+            <ul class="class-list">
+            {% for class in parallel.classes.all %}
+                <li>
+                    <a href="{% url 'class_detail' class.id %}" class="class-link">
+                        <strong>{{ class.parallel.level }}{{ class.letter }} класс</strong> — 
+                        {{ class.get_specialization_display }}
+                        <span class="badge">{{ class.students.count }} учеников</span>
+                    </a>
+                </li>
+            {% endfor %}
+            </ul>
+        {% else %}
+            <p class="empty-message">Классов пока нет</p>
+        {% endif %}
+    {% empty %}
+        <p class="empty-message">Параллели не добавлены</p>
+    {% endfor %}
+</div>
+
+<div class="card">
+    <h2>👨‍🎓 Ученики школы</h2>
+    {% if students %}
+        <div class="table-responsive">
+            <table class="students-table">
+                <thead>
+                    <tr>
+                        <th>ФИО</th>
+                        <th>Класс</th>
+                        <th>Средний балл</th>
+                        <th>Физкультура</th>
+                        <th>Родитель</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for student in students %}
+                    <tr>
+                        <td>
+                            <a href="{% url 'student_detail' student.id %}" class="student-link">
+                                {{ student.last_name }} {{ student.first_name }} {{ student.patronymic|default:"" }}
+                            </a>
+                        </td>
+                        <td>
+                            {% if student.student_class %}
+                                <a href="{% url 'class_detail' student.student_class.id %}" class="class-link">
+                                    {{ student.student_class.parallel.level }}{{ student.student_class.letter }}
+                                </a>
+                            {% else %}
+                                —
+                            {% endif %}
+                        </td>
+                        <td class="score-cell">
+                            {% if student.average_score >= 4.5 %}
+                                <span class="score excellent">{{ student.average_score }}</span>
+                            {% elif student.average_score >= 3 %}
+                                <span class="score good">{{ student.average_score }}</span>
+                            {% else %}
+                                <span class="score warning">{{ student.average_score }}</span>
+                            {% endif %}
+                        </td>
+                        <td>{{ student.get_physical_group_display }}</td>
+                        <td class="parent-cell">
+                            <div class="parent-name">{{ student.representative_full_name }}</div>
+                            <div class="parent-phone">{{ student.representative_phone }}</div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <p class="empty-message">Нет учеников. Добавьте учеников через админ-панель.</p>
+    {% endif %}
+</div>
+
+<style>
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+    
+    .stat-card {
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-3px);
+    }
+    
+    .stat-card h3 {
+        margin: 0 0 10px 0;
+        color: #2c3e50;
+        font-size: 1.1em;
+    }
+    
+    .stat-card p {
+        margin: 0;
+        font-size: 2.5em;
+        font-weight: bold;
+        color: #667eea;
+    }
+    
+    .card {
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 30px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .card h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        color: #2c3e50;
+        border-left: 4px solid #667eea;
+        padding-left: 15px;
+    }
+    
+    .class-list {
+        list-style: none;
+        padding: 0;
+    }
+    
+    .class-list li {
+        margin: 10px 0;
+        padding: 10px;
+        background: #f8f9fa;
+        border-radius: 8px;
+        transition: background 0.2s;
+    }
+    
+    .class-list li:hover {
+        background: #e9ecef;
+    }
+    
+    .class-link {
+        text-decoration: none;
+        color: #2c3e50;
+        display: block;
+    }
+    
+    .class-link strong {
+        color: #667eea;
+    }
+    
+    .badge {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        padding: 3px 10px;
+        border-radius: 20px;
+        font-size: 0.75em;
+        margin-left: 10px;
+    }
+    
+    .empty-message {
+        text-align: center;
+        color: #999;
+        padding: 20px;
+    }
+    
+    .table-responsive {
+        overflow-x: auto;
+    }
+    
+    .students-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    
+    .students-table th,
+    .students-table td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    
+    .students-table th {
+        background: #667eea;
+        color: white;
+        font-weight: bold;
+    }
+    
+    .students-table tr:hover {
+        background: #f8f9fa;
+    }
+    
+    .student-link {
+        text-decoration: none;
+        color: #2c3e50;
+        font-weight: 500;
+    }
+    
+    .student-link:hover {
+        color: #667eea;
+        text-decoration: underline;
+    }
+    
+    .score-cell {
+        text-align: center;
+    }
+    
+    .score {
+        display: inline-block;
+        padding: 3px 8px;
+        border-radius: 20px;
+        font-weight: bold;
+    }
+    
+    .score.excellent {
+        background: #27ae60;
+        color: white;
+    }
+    
+    .score.good {
+        background: #3498db;
+        color: white;
+    }
+    
+    .score.warning {
+        background: #e74c3c;
+        color: white;
+    }
+    
+    .parent-cell {
+        font-size: 0.85em;
+    }
+    
+    .parent-name {
+        font-weight: 500;
+        color: #2c3e50;
+    }
+    
+    .parent-phone {
+        color: #999;
+        font-size: 0.85em;
+    }
+    
+    @media (max-width: 768px) {
+        .students-table th,
+        .students-table td {
+            padding: 8px;
+            font-size: 0.85em;
+        }
+        
+        .parent-phone {
+            display: none;
+        }
+    }
+</style>
+{% endblock %}

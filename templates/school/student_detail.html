@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ student.last_name }} {{ student.first_name }} - Электронная школа{% endblock %}
+
+{% block content %}
+<div style="background: white; padding: 20px; border-radius: 15px;">
+    <a href="{% url 'index' %}" style="color: #667eea;">← Назад</a>
+    
+    <h1>{{ student.last_name }} {{ student.first_name }} {{ student.patronymic|default:"" }}</h1>
+    
+    <p><strong>📚 Класс:</strong> {{ student.student_class.parallel.level }}{{ student.student_class.letter }}</p>
+    <p><strong>🎂 Дата рождения:</strong> {{ student.birth_date|date:"d.m.Y" }}</p>
+    <p><strong>🏃 Физкультурная группа:</strong> {{ student.get_physical_group_display }}</p>
+    <p><strong>👨‍👩‍👧 Родитель:</strong> {{ student.representative_full_name }}</p>
+    <p><strong>📞 Телефон:</strong> {{ student.representative_phone }}</p>
+    <p><strong>📊 Средний балл:</strong> <strong style="color: #27ae60;">{{ student.average_score }}</strong></p>
+    <p><strong>⭐ Всего оценок:</strong> {{ total_grades }}</p>
+
+    <h2>📖 Оценки по предметам</h2>
+    
+    {% if subjects_grades %}
+        {% for subject_name, subject_grades in subjects_grades.items %}
+        <div style="border: 1px solid #ddd; border-radius: 10px; padding: 10px; margin-bottom: 15px;">
+            <h3 style="color: #667eea;">{{ subject_name }}</h3>
+            <p>Средний балл: <strong>{{ subjects_average|get_item:subject_name }}</strong></p>
+            <p>
+                {% for grade in subject_grades %}
+                    <span style="display: inline-block; width: 35px; height: 35px; line-height: 35px; text-align: center; border-radius: 50%; background: 
+                        {% if grade.grade == 5 %}#27ae60{% elif grade.grade == 4 %}#3498db{% elif grade.grade == 3 %}#f39c12{% else %}#e74c3c{% endif %};
+                        color: white; margin: 2px;">
+                        {{ grade.grade }}
+                    </span>
+                {% endfor %}
+            </p>
+        </div>
+        {% endfor %}
+    {% else %}
+        <p>😢 У ученика пока нет оценок.</p>
+        <p><a href="/admin/school/grade/add/">➕ Добавить оценку через админ-панель</a></p>
+    {% endif %}
+</div>
+
+<script>
+window.get_item = function(dict, key) {
+    if (dict && dict[key]) {
+        return dict[key];
+    }
+    return '—';
+};
+</script>
+{% endblock %}

@@ -1,0 +1,3831 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2f91f4ee971cbdeed94a45d46a099069 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2f91f4ee971cbdeed94a45d46a099069" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2f91f4ee971cbdeed94a45d46a099069 = L.map(
+                "map_2f91f4ee971cbdeed94a45d46a099069",
+                {
+                    center: [55.126937115384614, 70.29994910559441],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_70d267240c200ca1f4741b5afa2d6820 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_70d267240c200ca1f4741b5afa2d6820.addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var poly_line_cae33bf07ccac054ef7f65b4ebf3ca02 = L.polyline(
+                [[56.0, 93.0], [56.0, 93.0]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var marker_4a4720d08bfdc69fc2ad4209667ef6f6 = L.marker(
+                [55.99999999999999, 93.0],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_2231a152cbbf2e0eabcaee2b375fa930 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e8c159449fb7c5e8ac7d4552c0f41a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc0eefb2f494514d9b423b974c5e165f = $(`<div id="html_bc0eefb2f494514d9b423b974c5e165f" style="width: 100.0%; height: 100.0%;">📍 Место остановки</div>`)[0];
+                popup_2e8c159449fb7c5e8ac7d4552c0f41a9.setContent(html_bc0eefb2f494514d9b423b974c5e165f);
+            
+        
+
+        marker_4a4720d08bfdc69fc2ad4209667ef6f6.bindPopup(popup_2e8c159449fb7c5e8ac7d4552c0f41a9)
+        ;
+
+        
+    
+    
+                marker_4a4720d08bfdc69fc2ad4209667ef6f6.setIcon(icon_2231a152cbbf2e0eabcaee2b375fa930);
+            
+    
+            var marker_80fe7ea9fdc27c2c364228817bef16e8 = L.marker(
+                [53.20183740150869, 34.67906262],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_da0a0b81f3fec6106e4bc926f9785e4c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac1a64e91c623d0b40f1879edbbac513 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb7abd3ebd4ac3d2f5cdc7c854e441f6 = $(`<div id="html_eb7abd3ebd4ac3d2f5cdc7c854e441f6" style="width: 100.0%; height: 100.0%;">📍 Место остановки</div>`)[0];
+                popup_ac1a64e91c623d0b40f1879edbbac513.setContent(html_eb7abd3ebd4ac3d2f5cdc7c854e441f6);
+            
+        
+
+        marker_80fe7ea9fdc27c2c364228817bef16e8.bindPopup(popup_ac1a64e91c623d0b40f1879edbbac513)
+        ;
+
+        
+    
+    
+                marker_80fe7ea9fdc27c2c364228817bef16e8.setIcon(icon_da0a0b81f3fec6106e4bc926f9785e4c);
+            
+    
+            var marker_1c45941a4cac508ab48d8d2b056cdc0f = L.marker(
+                [52.8156338076947, 104.75244383076922],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_fde5357b0a2d04bdfc177f2ad0bd3a2f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_86fdff6b8ea8100033e9927321fb9b81 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fefae3432498f40741a73ec37df615ce = $(`<div id="html_fefae3432498f40741a73ec37df615ce" style="width: 100.0%; height: 100.0%;">📍 Место остановки</div>`)[0];
+                popup_86fdff6b8ea8100033e9927321fb9b81.setContent(html_fefae3432498f40741a73ec37df615ce);
+            
+        
+
+        marker_1c45941a4cac508ab48d8d2b056cdc0f.bindPopup(popup_86fdff6b8ea8100033e9927321fb9b81)
+        ;
+
+        
+    
+    
+                marker_1c45941a4cac508ab48d8d2b056cdc0f.setIcon(icon_fde5357b0a2d04bdfc177f2ad0bd3a2f);
+            
+    
+            var marker_b4d14d2fd22c9b8ef852e13d61d0a8c7 = L.marker(
+                [56.87914252005465, 35.93560866],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_437f170d8fe55ad29c4af251c894ebb3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f847d287eccf7e94665ef1c12e3fc678 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42b6a7ae6156a3fae855f32e2f4a9805 = $(`<div id="html_42b6a7ae6156a3fae855f32e2f4a9805" style="width: 100.0%; height: 100.0%;">📍 Место остановки</div>`)[0];
+                popup_f847d287eccf7e94665ef1c12e3fc678.setContent(html_42b6a7ae6156a3fae855f32e2f4a9805);
+            
+        
+
+        marker_b4d14d2fd22c9b8ef852e13d61d0a8c7.bindPopup(popup_f847d287eccf7e94665ef1c12e3fc678)
+        ;
+
+        
+    
+    
+                marker_b4d14d2fd22c9b8ef852e13d61d0a8c7.setIcon(icon_437f170d8fe55ad29c4af251c894ebb3);
+            
+    
+            var marker_0f945741b4e816806584a72c72b8be70 = L.marker(
+                [56.869709921245, 35.92537433999999],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_ec3a06960aa4507b747635533b404bbe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1c40057f364c07848ceb4e6b6bc77c98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c4b2d10a942c3c51fcffffc17b463673 = $(`<div id="html_c4b2d10a942c3c51fcffffc17b463673" style="width: 100.0%; height: 100.0%;">📍 Место остановки</div>`)[0];
+                popup_1c40057f364c07848ceb4e6b6bc77c98.setContent(html_c4b2d10a942c3c51fcffffc17b463673);
+            
+        
+
+        marker_0f945741b4e816806584a72c72b8be70.bindPopup(popup_1c40057f364c07848ceb4e6b6bc77c98)
+        ;
+
+        
+    
+    
+                marker_0f945741b4e816806584a72c72b8be70.setIcon(icon_ec3a06960aa4507b747635533b404bbe);
+            
+    
+            var marker_8885ef0ed6b1ccde6a7151c4963bfd45 = L.marker(
+                [55.70542855919309, 37.47906751176471],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_ffce70d1d1451cc5d32f6bbd11641c6d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebd80f6411816c434c456707411dcf4a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_484b0a4374f4dd6dc9bb2dd86bf5c576 = $(`<div id="html_484b0a4374f4dd6dc9bb2dd86bf5c576" style="width: 100.0%; height: 100.0%;">📍 Место остановки</div>`)[0];
+                popup_ebd80f6411816c434c456707411dcf4a.setContent(html_484b0a4374f4dd6dc9bb2dd86bf5c576);
+            
+        
+
+        marker_8885ef0ed6b1ccde6a7151c4963bfd45.bindPopup(popup_ebd80f6411816c434c456707411dcf4a)
+        ;
+
+        
+    
+    
+                marker_8885ef0ed6b1ccde6a7151c4963bfd45.setIcon(icon_ffce70d1d1451cc5d32f6bbd11641c6d);
+            
+    
+            var marker_d58c90171888baa33ce2f9c2e1dbcfe5 = L.marker(
+                [55.9968628, 93.0044373],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_1864fdaae2858ee892dd226771b0940f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6060b35647867832c2cb7e6af0a4802 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74d68c609b3d080d3ebba5d9d74549b7 = $(`<div id="html_74d68c609b3d080d3ebba5d9d74549b7" style="width: 100.0%; height: 100.0%;"><b>nan</b><br>amenity: drinking_water</div>`)[0];
+                popup_c6060b35647867832c2cb7e6af0a4802.setContent(html_74d68c609b3d080d3ebba5d9d74549b7);
+            
+        
+
+        marker_d58c90171888baa33ce2f9c2e1dbcfe5.bindPopup(popup_c6060b35647867832c2cb7e6af0a4802)
+        ;
+
+        
+    
+    
+                marker_d58c90171888baa33ce2f9c2e1dbcfe5.setIcon(icon_1864fdaae2858ee892dd226771b0940f);
+            
+    
+            var marker_fe990d1dd1c58fb2825b867489ca42e4 = L.marker(
+                [56.000666, 93.000252],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_a23ded0cef7d91a9d219c562e5f8934a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_39623849bffd7314464180975da1fdea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1cd589901ce42fd29a82185901de97eb = $(`<div id="html_1cd589901ce42fd29a82185901de97eb" style="width: 100.0%; height: 100.0%;"><b>ПитBull</b><br>shop: snowmobile</div>`)[0];
+                popup_39623849bffd7314464180975da1fdea.setContent(html_1cd589901ce42fd29a82185901de97eb);
+            
+        
+
+        marker_fe990d1dd1c58fb2825b867489ca42e4.bindPopup(popup_39623849bffd7314464180975da1fdea)
+        ;
+
+        
+    
+    
+                marker_fe990d1dd1c58fb2825b867489ca42e4.setIcon(icon_a23ded0cef7d91a9d219c562e5f8934a);
+            
+    
+            var marker_7ae2f627258319fc9573c6c5ea30a79a = L.marker(
+                [55.9998509, 93.000437],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_a1434d8f7a3c59f20a3f9a7dfc8634de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3d5096c1348a0bad802088815048e67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29e023678c4f8efbb92b1efde1a05789 = $(`<div id="html_29e023678c4f8efbb92b1efde1a05789" style="width: 100.0%; height: 100.0%;"><b>ГрандАвто</b><br>shop: car_repair</div>`)[0];
+                popup_c3d5096c1348a0bad802088815048e67.setContent(html_29e023678c4f8efbb92b1efde1a05789);
+            
+        
+
+        marker_7ae2f627258319fc9573c6c5ea30a79a.bindPopup(popup_c3d5096c1348a0bad802088815048e67)
+        ;
+
+        
+    
+    
+                marker_7ae2f627258319fc9573c6c5ea30a79a.setIcon(icon_a1434d8f7a3c59f20a3f9a7dfc8634de);
+            
+    
+            var marker_b52a6dd79cf6da6ceeb1ecd1bce1057f = L.marker(
+                [55.995569397939526, 93.00725716894341],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_43398b24d094dbde0587319054983f21 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b261a29664c9cde2b74a50833dbe4a96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a1a31860b5b5fbbc22301f7f89e9013 = $(`<div id="html_8a1a31860b5b5fbbc22301f7f89e9013" style="width: 100.0%; height: 100.0%;"><b>Средняя школа №88</b><br>школа</div>`)[0];
+                popup_b261a29664c9cde2b74a50833dbe4a96.setContent(html_8a1a31860b5b5fbbc22301f7f89e9013);
+            
+        
+
+        marker_b52a6dd79cf6da6ceeb1ecd1bce1057f.bindPopup(popup_b261a29664c9cde2b74a50833dbe4a96)
+        ;
+
+        
+    
+    
+                marker_b52a6dd79cf6da6ceeb1ecd1bce1057f.setIcon(icon_43398b24d094dbde0587319054983f21);
+            
+    
+            var marker_99873a3e718d6a55d7457c33b54de0fe = L.marker(
+                [52.8129017, 104.7579265],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_e15c5c683ddd8c415ae0048b55cadafa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ece8bb52c66c528897492315f5b14790 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_906ee9f82dccb28ab425ef7f1332d055 = $(`<div id="html_906ee9f82dccb28ab425ef7f1332d055" style="width: 100.0%; height: 100.0%;"><b>Кафе-бар "Лагуна"</b><br>бар</div>`)[0];
+                popup_ece8bb52c66c528897492315f5b14790.setContent(html_906ee9f82dccb28ab425ef7f1332d055);
+            
+        
+
+        marker_99873a3e718d6a55d7457c33b54de0fe.bindPopup(popup_ece8bb52c66c528897492315f5b14790)
+        ;
+
+        
+    
+    
+                marker_99873a3e718d6a55d7457c33b54de0fe.setIcon(icon_e15c5c683ddd8c415ae0048b55cadafa);
+            
+    
+            var marker_50993ffbb4e6cabed282376ecc6b5cf6 = L.marker(
+                [52.8153144, 104.7533853],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_73eb712d8d81e9e7da1810e54a3093d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3061f38b85c9d52fd987ae8e295e8cd4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_93f94f677268f7b2512990d2607bdac8 = $(`<div id="html_93f94f677268f7b2512990d2607bdac8" style="width: 100.0%; height: 100.0%;"><b>Вестас</b><br>shop: convenience</div>`)[0];
+                popup_3061f38b85c9d52fd987ae8e295e8cd4.setContent(html_93f94f677268f7b2512990d2607bdac8);
+            
+        
+
+        marker_50993ffbb4e6cabed282376ecc6b5cf6.bindPopup(popup_3061f38b85c9d52fd987ae8e295e8cd4)
+        ;
+
+        
+    
+    
+                marker_50993ffbb4e6cabed282376ecc6b5cf6.setIcon(icon_73eb712d8d81e9e7da1810e54a3093d8);
+            
+    
+            var marker_6aac8a74474e571f906ed416d0a6bc94 = L.marker(
+                [52.8124913, 104.7578546],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_42d34243b42ed17c942d8aa0c054f28e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7b0dba57db87ab68bb284ea45e7dff7f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e253faf574f0aad1b12ef56b42114cb = $(`<div id="html_4e253faf574f0aad1b12ef56b42114cb" style="width: 100.0%; height: 100.0%;"><b>Октябрь</b><br>shop: convenience</div>`)[0];
+                popup_7b0dba57db87ab68bb284ea45e7dff7f.setContent(html_4e253faf574f0aad1b12ef56b42114cb);
+            
+        
+
+        marker_6aac8a74474e571f906ed416d0a6bc94.bindPopup(popup_7b0dba57db87ab68bb284ea45e7dff7f)
+        ;
+
+        
+    
+    
+                marker_6aac8a74474e571f906ed416d0a6bc94.setIcon(icon_42d34243b42ed17c942d8aa0c054f28e);
+            
+    
+            var marker_1ada513ae4fc94df4dd8ebcee5eebd9e = L.marker(
+                [52.8130271, 104.7475522],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_4d9d1d058690edc57df9052990654974 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b1ee877d1a794a608b02bc539046d758 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77b51c6e380ddd86dffa9e0a8e583165 = $(`<div id="html_77b51c6e380ddd86dffa9e0a8e583165" style="width: 100.0%; height: 100.0%;"><b>Надежда</b><br>shop: convenience</div>`)[0];
+                popup_b1ee877d1a794a608b02bc539046d758.setContent(html_77b51c6e380ddd86dffa9e0a8e583165);
+            
+        
+
+        marker_1ada513ae4fc94df4dd8ebcee5eebd9e.bindPopup(popup_b1ee877d1a794a608b02bc539046d758)
+        ;
+
+        
+    
+    
+                marker_1ada513ae4fc94df4dd8ebcee5eebd9e.setIcon(icon_4d9d1d058690edc57df9052990654974);
+            
+    
+            var marker_b85ee218ae16ba05edb8f8e94ac7ec01 = L.marker(
+                [52.818772268176225, 104.75924108677383],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_50a8bf11c737c90c00f4753218796c1b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ba4ca214d647869e7727696967e2adb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa476f80a46aea88e6633ce3f1cc3a85 = $(`<div id="html_aa476f80a46aea88e6633ce3f1cc3a85" style="width: 100.0%; height: 100.0%;"><b>Белореченский №122</b><br>shop: convenience</div>`)[0];
+                popup_6ba4ca214d647869e7727696967e2adb.setContent(html_aa476f80a46aea88e6633ce3f1cc3a85);
+            
+        
+
+        marker_b85ee218ae16ba05edb8f8e94ac7ec01.bindPopup(popup_6ba4ca214d647869e7727696967e2adb)
+        ;
+
+        
+    
+    
+                marker_b85ee218ae16ba05edb8f8e94ac7ec01.setIcon(icon_50a8bf11c737c90c00f4753218796c1b);
+            
+    
+            var marker_3f8d394e04c6f628b15c05417abd0cf3 = L.marker(
+                [52.819310278820076, 104.75346714722133],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_ace34ee99d1cee47823a8d64ee967fb7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_155df99e6eb82f0a575dee1ee4d4d312 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e47ebfed8c224fc962f9194c195bd671 = $(`<div id="html_e47ebfed8c224fc962f9194c195bd671" style="width: 100.0%; height: 100.0%;"><b>Дом-интернат для престарелых</b><br>amenity: nursing_home</div>`)[0];
+                popup_155df99e6eb82f0a575dee1ee4d4d312.setContent(html_e47ebfed8c224fc962f9194c195bd671);
+            
+        
+
+        marker_3f8d394e04c6f628b15c05417abd0cf3.bindPopup(popup_155df99e6eb82f0a575dee1ee4d4d312)
+        ;
+
+        
+    
+    
+                marker_3f8d394e04c6f628b15c05417abd0cf3.setIcon(icon_ace34ee99d1cee47823a8d64ee967fb7);
+            
+    
+            var marker_35cdc9ead6dcaecc8cff8bcf0bb933bc = L.marker(
+                [52.81527905000001, 104.75407079999997],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_8bc81b624af06a02bbce2a1b5c7a5a96 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d067e8ed833d2dfd46484663f60aa03b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c755e483d4bfe0460987752fdba87251 = $(`<div id="html_c755e483d4bfe0460987752fdba87251" style="width: 100.0%; height: 100.0%;"><b>Абсолют</b><br>shop: convenience</div>`)[0];
+                popup_d067e8ed833d2dfd46484663f60aa03b.setContent(html_c755e483d4bfe0460987752fdba87251);
+            
+        
+
+        marker_35cdc9ead6dcaecc8cff8bcf0bb933bc.bindPopup(popup_d067e8ed833d2dfd46484663f60aa03b)
+        ;
+
+        
+    
+    
+                marker_35cdc9ead6dcaecc8cff8bcf0bb933bc.setIcon(icon_8bc81b624af06a02bbce2a1b5c7a5a96);
+            
+    
+            var marker_08e5f59bb8505689139cc02e3feb5c96 = L.marker(
+                [52.81092115846324, 104.74901650827293],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_57bd1b93af2d63716a211909b629dd8a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_269e606ecd73228759fa29a8187d6984 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca4361a0c279232d6061bfd3e217ad74 = $(`<div id="html_ca4361a0c279232d6061bfd3e217ad74" style="width: 100.0%; height: 100.0%;"><b>Детский сад "Родничок"</b><br>amenity: kindergarten</div>`)[0];
+                popup_269e606ecd73228759fa29a8187d6984.setContent(html_ca4361a0c279232d6061bfd3e217ad74);
+            
+        
+
+        marker_08e5f59bb8505689139cc02e3feb5c96.bindPopup(popup_269e606ecd73228759fa29a8187d6984)
+        ;
+
+        
+    
+    
+                marker_08e5f59bb8505689139cc02e3feb5c96.setIcon(icon_57bd1b93af2d63716a211909b629dd8a);
+            
+    
+            var marker_f6a58125b18f039a35cbae299a091f9e = L.marker(
+                [52.81106825098779, 104.74536334997221],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_d27fe70225d10e0eaff809335ecac38d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1b688eab0840eff1f96d9f6bda2fa8b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a52b0b58eebf7ae426f9276081602870 = $(`<div id="html_a52b0b58eebf7ae426f9276081602870" style="width: 100.0%; height: 100.0%;"><b>Детский сад "Светлячок"</b><br>amenity: kindergarten</div>`)[0];
+                popup_1b688eab0840eff1f96d9f6bda2fa8b0.setContent(html_a52b0b58eebf7ae426f9276081602870);
+            
+        
+
+        marker_f6a58125b18f039a35cbae299a091f9e.bindPopup(popup_1b688eab0840eff1f96d9f6bda2fa8b0)
+        ;
+
+        
+    
+    
+                marker_f6a58125b18f039a35cbae299a091f9e.setIcon(icon_d27fe70225d10e0eaff809335ecac38d);
+            
+    
+            var marker_d8393fe2dab0b540245b72d2313f0818 = L.marker(
+                [52.81871436054972, 104.7556990105608],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_e23e04c92a23bc6ad0d5c5519e00a1a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7964b2fc1ad4e90ae3c87b695948a22c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74aa642d7f30659d593b938e330f42dc = $(`<div id="html_74aa642d7f30659d593b938e330f42dc" style="width: 100.0%; height: 100.0%;"><b>ДЮСШ</b><br>школа</div>`)[0];
+                popup_7964b2fc1ad4e90ae3c87b695948a22c.setContent(html_74aa642d7f30659d593b938e330f42dc);
+            
+        
+
+        marker_d8393fe2dab0b540245b72d2313f0818.bindPopup(popup_7964b2fc1ad4e90ae3c87b695948a22c)
+        ;
+
+        
+    
+    
+                marker_d8393fe2dab0b540245b72d2313f0818.setIcon(icon_e23e04c92a23bc6ad0d5c5519e00a1a9);
+            
+    
+            var marker_e4e2db0c6bf01b4d7d77f44484023f28 = L.marker(
+                [52.8156181, 104.75934225],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_2d5bdeb59567d8b79057a277509933ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9a9829cc0435d8b0dc3a1eab345b8af5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_20064dabdd3fc8c9071c56ba8a9c9234 = $(`<div id="html_20064dabdd3fc8c9071c56ba8a9c9234" style="width: 100.0%; height: 100.0%;"><b>Рябина</b><br>shop: convenience</div>`)[0];
+                popup_9a9829cc0435d8b0dc3a1eab345b8af5.setContent(html_20064dabdd3fc8c9071c56ba8a9c9234);
+            
+        
+
+        marker_e4e2db0c6bf01b4d7d77f44484023f28.bindPopup(popup_9a9829cc0435d8b0dc3a1eab345b8af5)
+        ;
+
+        
+    
+    
+                marker_e4e2db0c6bf01b4d7d77f44484023f28.setIcon(icon_2d5bdeb59567d8b79057a277509933ff);
+            
+    
+            var marker_08ccfb4e3e7cf9df2e17e315492a2b2c = L.marker(
+                [56.874956, 35.9410535],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_3f5d99e2c53b0ea560bf46226f8dcc0f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c57d323b52f0074ed51bcfaadced60f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7b5e9aa14305790d2efb4eb080523f8 = $(`<div id="html_f7b5e9aa14305790d2efb4eb080523f8" style="width: 100.0%; height: 100.0%;"><b>Сургутнефтегаз</b><br>amenity: fuel</div>`)[0];
+                popup_c57d323b52f0074ed51bcfaadced60f7.setContent(html_f7b5e9aa14305790d2efb4eb080523f8);
+            
+        
+
+        marker_08ccfb4e3e7cf9df2e17e315492a2b2c.bindPopup(popup_c57d323b52f0074ed51bcfaadced60f7)
+        ;
+
+        
+    
+    
+                marker_08ccfb4e3e7cf9df2e17e315492a2b2c.setIcon(icon_3f5d99e2c53b0ea560bf46226f8dcc0f);
+            
+    
+            var marker_57b356257bf1e94b85735230f1d7ecb8 = L.marker(
+                [56.8805898, 35.9287571],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_c59650b00f35a2adb944b3799bb594a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_06b528fe3d45ebb62f6caa7a1c93fc79 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0681da625278c6e0296b493adf8ed62b = $(`<div id="html_0681da625278c6e0296b493adf8ed62b" style="width: 100.0%; height: 100.0%;"><b>Виктория</b><br>супермаркет</div>`)[0];
+                popup_06b528fe3d45ebb62f6caa7a1c93fc79.setContent(html_0681da625278c6e0296b493adf8ed62b);
+            
+        
+
+        marker_57b356257bf1e94b85735230f1d7ecb8.bindPopup(popup_06b528fe3d45ebb62f6caa7a1c93fc79)
+        ;
+
+        
+    
+    
+                marker_57b356257bf1e94b85735230f1d7ecb8.setIcon(icon_c59650b00f35a2adb944b3799bb594a4);
+            
+    
+            var marker_c0f4f0c78c009c15b1855991fa2cb1b9 = L.marker(
+                [56.876809, 35.9306216],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_8658c0d43a85385db3fd411d1e73d6a3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_316d128f6375348c6862b8c7d0d5ed82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c91e32065d8d93db0a7be71a28e2a2e8 = $(`<div id="html_c91e32065d8d93db0a7be71a28e2a2e8" style="width: 100.0%; height: 100.0%;"><b>Минимаркет</b><br>shop: yes</div>`)[0];
+                popup_316d128f6375348c6862b8c7d0d5ed82.setContent(html_c91e32065d8d93db0a7be71a28e2a2e8);
+            
+        
+
+        marker_c0f4f0c78c009c15b1855991fa2cb1b9.bindPopup(popup_316d128f6375348c6862b8c7d0d5ed82)
+        ;
+
+        
+    
+    
+                marker_c0f4f0c78c009c15b1855991fa2cb1b9.setIcon(icon_8658c0d43a85385db3fd411d1e73d6a3);
+            
+    
+            var marker_692b0c04f415944b0e1300d942d60473 = L.marker(
+                [56.8805785, 35.9294638],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_118a73f572955b07cc60d1a76bfe4a25 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5e441027d2e82de44b846174c43e792a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a309086cd1c0ee8c43b5180c564ec15 = $(`<div id="html_9a309086cd1c0ee8c43b5180c564ec15" style="width: 100.0%; height: 100.0%;"><b>Вавилон</b><br>ресторан</div>`)[0];
+                popup_5e441027d2e82de44b846174c43e792a.setContent(html_9a309086cd1c0ee8c43b5180c564ec15);
+            
+        
+
+        marker_692b0c04f415944b0e1300d942d60473.bindPopup(popup_5e441027d2e82de44b846174c43e792a)
+        ;
+
+        
+    
+    
+                marker_692b0c04f415944b0e1300d942d60473.setIcon(icon_118a73f572955b07cc60d1a76bfe4a25);
+            
+    
+            var marker_5122372d4d33f0d1823d22182cfd93b5 = L.marker(
+                [56.8749245, 35.9295218],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_5ff0247b0a586932b8a544daac7d8b01 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d445f821fb542ad48f339709c9efa15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_71519839616b57fc91087b1b3e177797 = $(`<div id="html_71519839616b57fc91087b1b3e177797" style="width: 100.0%; height: 100.0%;"><b>Фрукт</b><br>супермаркет</div>`)[0];
+                popup_7d445f821fb542ad48f339709c9efa15.setContent(html_71519839616b57fc91087b1b3e177797);
+            
+        
+
+        marker_5122372d4d33f0d1823d22182cfd93b5.bindPopup(popup_7d445f821fb542ad48f339709c9efa15)
+        ;
+
+        
+    
+    
+                marker_5122372d4d33f0d1823d22182cfd93b5.setIcon(icon_5ff0247b0a586932b8a544daac7d8b01);
+            
+    
+            var marker_21a2ba3e68543d3c9132fb25cd8b2657 = L.marker(
+                [56.8785013, 35.9293035],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_66dff950b0782a5ffb1db86321f2cdc4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_039ebdc9763e5a6f1a179fe971993fd5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94170d651c2bde6cb32958ce4874f3bb = $(`<div id="html_94170d651c2bde6cb32958ce4874f3bb" style="width: 100.0%; height: 100.0%;"><b>Мангал</b><br>кафе</div>`)[0];
+                popup_039ebdc9763e5a6f1a179fe971993fd5.setContent(html_94170d651c2bde6cb32958ce4874f3bb);
+            
+        
+
+        marker_21a2ba3e68543d3c9132fb25cd8b2657.bindPopup(popup_039ebdc9763e5a6f1a179fe971993fd5)
+        ;
+
+        
+    
+    
+                marker_21a2ba3e68543d3c9132fb25cd8b2657.setIcon(icon_66dff950b0782a5ffb1db86321f2cdc4);
+            
+    
+            var marker_3f99383972d6245b0edd0e6147eb7c17 = L.marker(
+                [56.8690484, 35.9233494],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_e6981be89f355920a949f407c8f26643 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8da98601ff7d456cc68edd05ac28dc94 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2afe0799d8ce082c8a38cf861c476ea = $(`<div id="html_b2afe0799d8ce082c8a38cf861c476ea" style="width: 100.0%; height: 100.0%;"><b>Церковь Никиты Великомученика</b><br>amenity: place_of_worship</div>`)[0];
+                popup_8da98601ff7d456cc68edd05ac28dc94.setContent(html_b2afe0799d8ce082c8a38cf861c476ea);
+            
+        
+
+        marker_3f99383972d6245b0edd0e6147eb7c17.bindPopup(popup_8da98601ff7d456cc68edd05ac28dc94)
+        ;
+
+        
+    
+    
+                marker_3f99383972d6245b0edd0e6147eb7c17.setIcon(icon_e6981be89f355920a949f407c8f26643);
+            
+    
+            var marker_9cf5b7854657aeed434b0f87b47a5031 = L.marker(
+                [56.8673204, 35.9265813],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_b90388034c2f12b3102dbad42eddf62b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a82f847f10f359b2b35b44ad850079f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c2a818ee08efa39f35d243cc9ae744e = $(`<div id="html_3c2a818ee08efa39f35d243cc9ae744e" style="width: 100.0%; height: 100.0%;"><b>Микс</b><br>shop: convenience</div>`)[0];
+                popup_a82f847f10f359b2b35b44ad850079f8.setContent(html_3c2a818ee08efa39f35d243cc9ae744e);
+            
+        
+
+        marker_9cf5b7854657aeed434b0f87b47a5031.bindPopup(popup_a82f847f10f359b2b35b44ad850079f8)
+        ;
+
+        
+    
+    
+                marker_9cf5b7854657aeed434b0f87b47a5031.setIcon(icon_b90388034c2f12b3102dbad42eddf62b);
+            
+    
+            var marker_47f2818ac8e7f8c8ae392cfac1e34f5a = L.marker(
+                [56.8652698, 35.9174963],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_79dec0ddf08b88f386f122041c2ec9be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebe0438f7b15a975d5255d5fb44925ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b5b0a84115a6453b26495eae3725e3b = $(`<div id="html_5b5b0a84115a6453b26495eae3725e3b" style="width: 100.0%; height: 100.0%;"><b>Детский сад №100</b><br>amenity: kindergarten</div>`)[0];
+                popup_ebe0438f7b15a975d5255d5fb44925ff.setContent(html_5b5b0a84115a6453b26495eae3725e3b);
+            
+        
+
+        marker_47f2818ac8e7f8c8ae392cfac1e34f5a.bindPopup(popup_ebe0438f7b15a975d5255d5fb44925ff)
+        ;
+
+        
+    
+    
+                marker_47f2818ac8e7f8c8ae392cfac1e34f5a.setIcon(icon_79dec0ddf08b88f386f122041c2ec9be);
+            
+    
+            var marker_afcb9b6a70e4e9b76085e41512f6e871 = L.marker(
+                [56.8723027, 35.9296094],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_e88a23b001ad848590a26170f1a23a59 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db7190aa17ab867c47ea9cda373fadc2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2d3d756608fdcfe43a65f22601489c2 = $(`<div id="html_a2d3d756608fdcfe43a65f22601489c2" style="width: 100.0%; height: 100.0%;"><b>Тверской учебно-курсовой комбинат автомобильного транспорта.</b><br>amenity: driving_school</div>`)[0];
+                popup_db7190aa17ab867c47ea9cda373fadc2.setContent(html_a2d3d756608fdcfe43a65f22601489c2);
+            
+        
+
+        marker_afcb9b6a70e4e9b76085e41512f6e871.bindPopup(popup_db7190aa17ab867c47ea9cda373fadc2)
+        ;
+
+        
+    
+    
+                marker_afcb9b6a70e4e9b76085e41512f6e871.setIcon(icon_e88a23b001ad848590a26170f1a23a59);
+            
+    
+            var marker_25cf9fd52b68436b50ef489ea2bb6f77 = L.marker(
+                [56.8673099, 35.9266349],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_7f053c9597411248614ed873cd2750e5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ba97be30dcd6fc8bc7ab62e86718ac9b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b3ad768820313aa8a4347edf3894e2b = $(`<div id="html_4b3ad768820313aa8a4347edf3894e2b" style="width: 100.0%; height: 100.0%;"><b>1007 мелочей</b><br>shop: hardware</div>`)[0];
+                popup_ba97be30dcd6fc8bc7ab62e86718ac9b.setContent(html_4b3ad768820313aa8a4347edf3894e2b);
+            
+        
+
+        marker_25cf9fd52b68436b50ef489ea2bb6f77.bindPopup(popup_ba97be30dcd6fc8bc7ab62e86718ac9b)
+        ;
+
+        
+    
+    
+                marker_25cf9fd52b68436b50ef489ea2bb6f77.setIcon(icon_7f053c9597411248614ed873cd2750e5);
+            
+    
+            var marker_66d12cb3946f9de09de72c1770ee6f10 = L.marker(
+                [56.8677104, 35.9255579],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_4ddf6e19d1b640402e5a2f7c61de19d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_37b9e714adb739d0474628c03ef5f1ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1539a01e1112c95401e30d6544f628bb = $(`<div id="html_1539a01e1112c95401e30d6544f628bb" style="width: 100.0%; height: 100.0%;"><b>Хозтовары</b><br>shop: doityourself</div>`)[0];
+                popup_37b9e714adb739d0474628c03ef5f1ba.setContent(html_1539a01e1112c95401e30d6544f628bb);
+            
+        
+
+        marker_66d12cb3946f9de09de72c1770ee6f10.bindPopup(popup_37b9e714adb739d0474628c03ef5f1ba)
+        ;
+
+        
+    
+    
+                marker_66d12cb3946f9de09de72c1770ee6f10.setIcon(icon_4ddf6e19d1b640402e5a2f7c61de19d8);
+            
+    
+            var marker_94842a399a64c9a79d7eeeac6ea836b4 = L.marker(
+                [56.8708076, 35.9214724],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_894b7cac5635ed56de24d2497a3da88a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89cebd423371cc35e45cff10bfba7a25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be294b47a4af8ebf170be172069a5db2 = $(`<div id="html_be294b47a4af8ebf170be172069a5db2" style="width: 100.0%; height: 100.0%;"><b>Отделение №7</b><br>amenity: post_office</div>`)[0];
+                popup_89cebd423371cc35e45cff10bfba7a25.setContent(html_be294b47a4af8ebf170be172069a5db2);
+            
+        
+
+        marker_94842a399a64c9a79d7eeeac6ea836b4.bindPopup(popup_89cebd423371cc35e45cff10bfba7a25)
+        ;
+
+        
+    
+    
+                marker_94842a399a64c9a79d7eeeac6ea836b4.setIcon(icon_894b7cac5635ed56de24d2497a3da88a);
+            
+    
+            var marker_115153ac316f3544ba96889ce2a52a08 = L.marker(
+                [56.8677952, 35.9179614],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_fd3518bec7e025e1289ed0e2805b74bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_26c441f26bc1b467018a248eac3cae2b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1964722616b05f8ed175b1f3d2bcd82 = $(`<div id="html_d1964722616b05f8ed175b1f3d2bcd82" style="width: 100.0%; height: 100.0%;"><b>Тверца</b><br>бар</div>`)[0];
+                popup_26c441f26bc1b467018a248eac3cae2b.setContent(html_d1964722616b05f8ed175b1f3d2bcd82);
+            
+        
+
+        marker_115153ac316f3544ba96889ce2a52a08.bindPopup(popup_26c441f26bc1b467018a248eac3cae2b)
+        ;
+
+        
+    
+    
+                marker_115153ac316f3544ba96889ce2a52a08.setIcon(icon_fd3518bec7e025e1289ed0e2805b74bd);
+            
+    
+            var marker_a892f28696d348b46d43d48586eff8ed = L.marker(
+                [56.8670763, 35.9314326],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_d94c2e5eb72ba1c58a54cb5f65398b13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf0aaa47b1490e8ac4ae121e4281dee7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eaba44ebcb3bfbcbeadd6a071ffe58b8 = $(`<div id="html_eaba44ebcb3bfbcbeadd6a071ffe58b8" style="width: 100.0%; height: 100.0%;"><b>Ozon</b><br>shop: outpost</div>`)[0];
+                popup_cf0aaa47b1490e8ac4ae121e4281dee7.setContent(html_eaba44ebcb3bfbcbeadd6a071ffe58b8);
+            
+        
+
+        marker_a892f28696d348b46d43d48586eff8ed.bindPopup(popup_cf0aaa47b1490e8ac4ae121e4281dee7)
+        ;
+
+        
+    
+    
+                marker_a892f28696d348b46d43d48586eff8ed.setIcon(icon_d94c2e5eb72ba1c58a54cb5f65398b13);
+            
+    
+            var marker_87ed8dd0991b05d9602d2569616baf98 = L.marker(
+                [56.8658219, 35.9323326],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_bc2bb0fa4c8d64e71d89a5ee01640176 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c1b2b25c67e2717057ebaa4e571456fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4ace5b0c65c74bbe39d2b582b308b86e = $(`<div id="html_4ace5b0c65c74bbe39d2b582b308b86e" style="width: 100.0%; height: 100.0%;"><b>Велосалон Lorak Trade</b><br>shop: bicycle</div>`)[0];
+                popup_c1b2b25c67e2717057ebaa4e571456fe.setContent(html_4ace5b0c65c74bbe39d2b582b308b86e);
+            
+        
+
+        marker_87ed8dd0991b05d9602d2569616baf98.bindPopup(popup_c1b2b25c67e2717057ebaa4e571456fe)
+        ;
+
+        
+    
+    
+                marker_87ed8dd0991b05d9602d2569616baf98.setIcon(icon_bc2bb0fa4c8d64e71d89a5ee01640176);
+            
+    
+            var marker_da31034b9d256bbb50266a890e40b28c = L.marker(
+                [56.8683385, 35.9301558],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_c6c623dce5d38ed5b9f18630e1ddbad5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5fe661a39883398629ca1aa5746db758 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6c6a977fdb99a01afba948e84798572 = $(`<div id="html_f6c6a977fdb99a01afba948e84798572" style="width: 100.0%; height: 100.0%;"><b>Гостевой дом Тверь</b><br>tourism: guest_house</div>`)[0];
+                popup_5fe661a39883398629ca1aa5746db758.setContent(html_f6c6a977fdb99a01afba948e84798572);
+            
+        
+
+        marker_da31034b9d256bbb50266a890e40b28c.bindPopup(popup_5fe661a39883398629ca1aa5746db758)
+        ;
+
+        
+    
+    
+                marker_da31034b9d256bbb50266a890e40b28c.setIcon(icon_c6c623dce5d38ed5b9f18630e1ddbad5);
+            
+    
+            var marker_cdd4ea4c27be005908eb14dcd5fca227 = L.marker(
+                [56.869418904398444, 35.91633650471748],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_1cf91ce9e438462d715da249405f2929 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f961f69fca52f667553fb07d31691f52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41f3758228f3a9a36b3a7006f1ff42aa = $(`<div id="html_41f3758228f3a9a36b3a7006f1ff42aa" style="width: 100.0%; height: 100.0%;"><b>Ботанический сад</b><br>парк</div>`)[0];
+                popup_f961f69fca52f667553fb07d31691f52.setContent(html_41f3758228f3a9a36b3a7006f1ff42aa);
+            
+        
+
+        marker_cdd4ea4c27be005908eb14dcd5fca227.bindPopup(popup_f961f69fca52f667553fb07d31691f52)
+        ;
+
+        
+    
+    
+                marker_cdd4ea4c27be005908eb14dcd5fca227.setIcon(icon_1cf91ce9e438462d715da249405f2929);
+            
+    
+            var marker_8d70576aecaef6293b4d590198c5825d = L.marker(
+                [56.86874130197696, 35.91745063416373],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_3e6d8b3af08c1f4026e476524fc51243 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c78a015b911c79ab4e50052bfc51383 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e945a2e4f6d1ca72f26ef1a2a12810b4 = $(`<div id="html_e945a2e4f6d1ca72f26ef1a2a12810b4" style="width: 100.0%; height: 100.0%;"><b>Яхтклуб</b><br>leisure: marina</div>`)[0];
+                popup_3c78a015b911c79ab4e50052bfc51383.setContent(html_e945a2e4f6d1ca72f26ef1a2a12810b4);
+            
+        
+
+        marker_8d70576aecaef6293b4d590198c5825d.bindPopup(popup_3c78a015b911c79ab4e50052bfc51383)
+        ;
+
+        
+    
+    
+                marker_8d70576aecaef6293b4d590198c5825d.setIcon(icon_3e6d8b3af08c1f4026e476524fc51243);
+            
+    
+            var marker_5a4a0eb4335dc06e544d556ff04bd712 = L.marker(
+                [56.869783749999996, 35.927667199999995],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_18993b6fb338dd1d5fc15cd172b01632 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f1239dab2f4ff194bfdb56bbc3a16ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8799074ba116ba187da149cd2a0d1303 = $(`<div id="html_8799074ba116ba187da149cd2a0d1303" style="width: 100.0%; height: 100.0%;"><b>Детский сад №36</b><br>amenity: kindergarten</div>`)[0];
+                popup_1f1239dab2f4ff194bfdb56bbc3a16ba.setContent(html_8799074ba116ba187da149cd2a0d1303);
+            
+        
+
+        marker_5a4a0eb4335dc06e544d556ff04bd712.bindPopup(popup_1f1239dab2f4ff194bfdb56bbc3a16ba)
+        ;
+
+        
+    
+    
+                marker_5a4a0eb4335dc06e544d556ff04bd712.setIcon(icon_18993b6fb338dd1d5fc15cd172b01632);
+            
+    
+            var marker_8f76e197e3977df9dc85c077b61b3806 = L.marker(
+                [56.86996265698427, 35.92524185649921],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_3741b7942932fa9aa0e83cbd54e9bb5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ff2be5cf0f884afb2adb8bba65cda44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad715f46e05c427c6d9b3b0d0e7f173e = $(`<div id="html_ad715f46e05c427c6d9b3b0d0e7f173e" style="width: 100.0%; height: 100.0%;"><b>Средняя общеобразовательная школа (МОУ СОШ) № 3</b><br>школа</div>`)[0];
+                popup_3ff2be5cf0f884afb2adb8bba65cda44.setContent(html_ad715f46e05c427c6d9b3b0d0e7f173e);
+            
+        
+
+        marker_8f76e197e3977df9dc85c077b61b3806.bindPopup(popup_3ff2be5cf0f884afb2adb8bba65cda44)
+        ;
+
+        
+    
+    
+                marker_8f76e197e3977df9dc85c077b61b3806.setIcon(icon_3741b7942932fa9aa0e83cbd54e9bb5b);
+            
+    
+            var marker_b60826cc139135b933b28a62baf8965c = L.marker(
+                [56.86564818076189, 35.92639784584825],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_a394ce5b5dcad4a7b599a5b04bf310cd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7999ecee028b0fb86416a65a990bdbeb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b04a047ac650ba36d5ba16443cd1b67c = $(`<div id="html_b04a047ac650ba36d5ba16443cd1b67c" style="width: 100.0%; height: 100.0%;"><b>Церковь Сергия Радонежского</b><br>amenity: place_of_worship</div>`)[0];
+                popup_7999ecee028b0fb86416a65a990bdbeb.setContent(html_b04a047ac650ba36d5ba16443cd1b67c);
+            
+        
+
+        marker_b60826cc139135b933b28a62baf8965c.bindPopup(popup_7999ecee028b0fb86416a65a990bdbeb)
+        ;
+
+        
+    
+    
+                marker_b60826cc139135b933b28a62baf8965c.setIcon(icon_a394ce5b5dcad4a7b599a5b04bf310cd);
+            
+    
+            var marker_1b72d2f1e29aeb31b7187d76e2132d40 = L.marker(
+                [55.7035384, 37.4734199],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_8dac7588ecd007b646658f1117ff2dd7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b6e5645fb09eebad7e655da9e9070003 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_686ad25a1b98ec86d6630968de3075f7 = $(`<div id="html_686ad25a1b98ec86d6630968de3075f7" style="width: 100.0%; height: 100.0%;"><b>Пятёрочка</b><br>супермаркет</div>`)[0];
+                popup_b6e5645fb09eebad7e655da9e9070003.setContent(html_686ad25a1b98ec86d6630968de3075f7);
+            
+        
+
+        marker_1b72d2f1e29aeb31b7187d76e2132d40.bindPopup(popup_b6e5645fb09eebad7e655da9e9070003)
+        ;
+
+        
+    
+    
+                marker_1b72d2f1e29aeb31b7187d76e2132d40.setIcon(icon_8dac7588ecd007b646658f1117ff2dd7);
+            
+    
+            var marker_5e6672d99d8e30a50da346731b2f3c38 = L.marker(
+                [55.7082741, 37.4804857],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_61707c10e6337d45f770a4db1658e31b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_45b8191d56a8ed7b248a147b1cb34238 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf6cb4a15ad2e937f148bad4625059a2 = $(`<div id="html_cf6cb4a15ad2e937f148bad4625059a2" style="width: 100.0%; height: 100.0%;"><b>Москва 119501</b><br>amenity: post_office</div>`)[0];
+                popup_45b8191d56a8ed7b248a147b1cb34238.setContent(html_cf6cb4a15ad2e937f148bad4625059a2);
+            
+        
+
+        marker_5e6672d99d8e30a50da346731b2f3c38.bindPopup(popup_45b8191d56a8ed7b248a147b1cb34238)
+        ;
+
+        
+    
+    
+                marker_5e6672d99d8e30a50da346731b2f3c38.setIcon(icon_61707c10e6337d45f770a4db1658e31b);
+            
+    
+            var marker_f3e635e4419ea7157488a50097f084ab = L.marker(
+                [55.7077107, 37.4800151],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_8e010c20624c6f97bbceb3d5f68b333d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8da2ff0001dae9f2e38a7be74c10793 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13fbee5a63fbf81ec1f521befd29abda = $(`<div id="html_13fbee5a63fbf81ec1f521befd29abda" style="width: 100.0%; height: 100.0%;"><b>Базис</b><br>супермаркет</div>`)[0];
+                popup_b8da2ff0001dae9f2e38a7be74c10793.setContent(html_13fbee5a63fbf81ec1f521befd29abda);
+            
+        
+
+        marker_f3e635e4419ea7157488a50097f084ab.bindPopup(popup_b8da2ff0001dae9f2e38a7be74c10793)
+        ;
+
+        
+    
+    
+                marker_f3e635e4419ea7157488a50097f084ab.setIcon(icon_8e010c20624c6f97bbceb3d5f68b333d);
+            
+    
+            var marker_4ccd82cffa90daeb1def0ef45ece6a0e = L.marker(
+                [55.7059511, 37.4789091],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_2cd0986f71c14fb4b2a91c5a42abb6a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0076a1bd21437ce55a434217b4d40c05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da189e625ffe90a1f8b644b9bd28cf3a = $(`<div id="html_da189e625ffe90a1f8b644b9bd28cf3a" style="width: 100.0%; height: 100.0%;"><b>Аромат</b><br>shop: convenience</div>`)[0];
+                popup_0076a1bd21437ce55a434217b4d40c05.setContent(html_da189e625ffe90a1f8b644b9bd28cf3a);
+            
+        
+
+        marker_4ccd82cffa90daeb1def0ef45ece6a0e.bindPopup(popup_0076a1bd21437ce55a434217b4d40c05)
+        ;
+
+        
+    
+    
+                marker_4ccd82cffa90daeb1def0ef45ece6a0e.setIcon(icon_2cd0986f71c14fb4b2a91c5a42abb6a1);
+            
+    
+            var marker_467d58a4d46f7c4a833743d275db30e3 = L.marker(
+                [55.7062187, 37.4778337],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_06ec158fb1efd2055e6f587ac2cd041e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8e197cb056627f0144ab8700a54f57d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52dab1c25b4fdaf77cd379f7dfa85916 = $(`<div id="html_52dab1c25b4fdaf77cd379f7dfa85916" style="width: 100.0%; height: 100.0%;"><b>Лика</b><br>shop: hairdresser</div>`)[0];
+                popup_8e197cb056627f0144ab8700a54f57d8.setContent(html_52dab1c25b4fdaf77cd379f7dfa85916);
+            
+        
+
+        marker_467d58a4d46f7c4a833743d275db30e3.bindPopup(popup_8e197cb056627f0144ab8700a54f57d8)
+        ;
+
+        
+    
+    
+                marker_467d58a4d46f7c4a833743d275db30e3.setIcon(icon_06ec158fb1efd2055e6f587ac2cd041e);
+            
+    
+            var marker_6a3ac280cc414a6ceea2c53f5527df99 = L.marker(
+                [55.7054157, 37.4784252],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_86c693c7fcad6a67cf44e9d0282cd108 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d7440a4d893aab86381da60616bc8913 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8995d4aa3ead1640b01e37e2584f08a = $(`<div id="html_e8995d4aa3ead1640b01e37e2584f08a" style="width: 100.0%; height: 100.0%;"><b>Столичные аптеки</b><br>аптека</div>`)[0];
+                popup_d7440a4d893aab86381da60616bc8913.setContent(html_e8995d4aa3ead1640b01e37e2584f08a);
+            
+        
+
+        marker_6a3ac280cc414a6ceea2c53f5527df99.bindPopup(popup_d7440a4d893aab86381da60616bc8913)
+        ;
+
+        
+    
+    
+                marker_6a3ac280cc414a6ceea2c53f5527df99.setIcon(icon_86c693c7fcad6a67cf44e9d0282cd108);
+            
+    
+            var marker_5d3936caaba0b8b4f5d8649ce4b13d45 = L.marker(
+                [55.7070695, 37.4799104],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_60616971f5c016b80175f2481e76c700 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_500b7f74662e020e1e9c2e950e34a1e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_20fc74f9f09cdd6bc42d1a27e19fbce8 = $(`<div id="html_20fc74f9f09cdd6bc42d1a27e19fbce8" style="width: 100.0%; height: 100.0%;"><b>Подворье</b><br>shop: convenience</div>`)[0];
+                popup_500b7f74662e020e1e9c2e950e34a1e0.setContent(html_20fc74f9f09cdd6bc42d1a27e19fbce8);
+            
+        
+
+        marker_5d3936caaba0b8b4f5d8649ce4b13d45.bindPopup(popup_500b7f74662e020e1e9c2e950e34a1e0)
+        ;
+
+        
+    
+    
+                marker_5d3936caaba0b8b4f5d8649ce4b13d45.setIcon(icon_60616971f5c016b80175f2481e76c700);
+            
+    
+            var marker_818e3c9782cb06334bbd6df17995ccb1 = L.marker(
+                [55.7083453, 37.4840763],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_c1b3fb1649116e74fbf09e489ace3c90 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_57fb8aec919750e64855d45e1472647a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9563b13bc5aaccbf6394ded06b44689e = $(`<div id="html_9563b13bc5aaccbf6394ded06b44689e" style="width: 100.0%; height: 100.0%;"><b>Keep Fit</b><br>leisure: fitness_centre</div>`)[0];
+                popup_57fb8aec919750e64855d45e1472647a.setContent(html_9563b13bc5aaccbf6394ded06b44689e);
+            
+        
+
+        marker_818e3c9782cb06334bbd6df17995ccb1.bindPopup(popup_57fb8aec919750e64855d45e1472647a)
+        ;
+
+        
+    
+    
+                marker_818e3c9782cb06334bbd6df17995ccb1.setIcon(icon_c1b3fb1649116e74fbf09e489ace3c90);
+            
+    
+            var marker_beaf18bf5a7f51f58f7798ac774c978b = L.marker(
+                [55.7085936, 37.4848385],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_7a03f9efd5b0db745e0bbb515a1cb9af = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a47424d8d789b17e611b77a135233784 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_01f989d20ab7d7925bf11cf37a731765 = $(`<div id="html_01f989d20ab7d7925bf11cf37a731765" style="width: 100.0%; height: 100.0%;"><b>Дикси</b><br>супермаркет</div>`)[0];
+                popup_a47424d8d789b17e611b77a135233784.setContent(html_01f989d20ab7d7925bf11cf37a731765);
+            
+        
+
+        marker_beaf18bf5a7f51f58f7798ac774c978b.bindPopup(popup_a47424d8d789b17e611b77a135233784)
+        ;
+
+        
+    
+    
+                marker_beaf18bf5a7f51f58f7798ac774c978b.setIcon(icon_7a03f9efd5b0db745e0bbb515a1cb9af);
+            
+    
+            var marker_e80ceb20f2f1adfb68e3f078294b8853 = L.marker(
+                [55.705394, 37.4793345],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_2167e52e93a16fb9611825028183b2a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_61d36eb17e989d6eb6cee18bbb0f9248 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a77e8f6858550bd7d68c2e0c1e845d3 = $(`<div id="html_6a77e8f6858550bd7d68c2e0c1e845d3" style="width: 100.0%; height: 100.0%;"><b>Сушишоп</b><br>фаст-фуд</div>`)[0];
+                popup_61d36eb17e989d6eb6cee18bbb0f9248.setContent(html_6a77e8f6858550bd7d68c2e0c1e845d3);
+            
+        
+
+        marker_e80ceb20f2f1adfb68e3f078294b8853.bindPopup(popup_61d36eb17e989d6eb6cee18bbb0f9248)
+        ;
+
+        
+    
+    
+                marker_e80ceb20f2f1adfb68e3f078294b8853.setIcon(icon_2167e52e93a16fb9611825028183b2a5);
+            
+    
+            var marker_6eda60d4d83988cd537e5d3902fa1ef7 = L.marker(
+                [55.7089987, 37.4842137],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_aad741ca7327244677caca9cacf1f19b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ee510285f5a2e16b44058e0a4b66632 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a45820946f5f00c1eddc4814d0f8ec2 = $(`<div id="html_5a45820946f5f00c1eddc4814d0f8ec2" style="width: 100.0%; height: 100.0%;"><b>на горке 45</b><br>shop: convenience</div>`)[0];
+                popup_9ee510285f5a2e16b44058e0a4b66632.setContent(html_5a45820946f5f00c1eddc4814d0f8ec2);
+            
+        
+
+        marker_6eda60d4d83988cd537e5d3902fa1ef7.bindPopup(popup_9ee510285f5a2e16b44058e0a4b66632)
+        ;
+
+        
+    
+    
+                marker_6eda60d4d83988cd537e5d3902fa1ef7.setIcon(icon_aad741ca7327244677caca9cacf1f19b);
+            
+    
+            var marker_0a79b531e817d6298411aef062492e55 = L.marker(
+                [55.7089848, 37.4829729],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_22927230f52b917d3cca36054b5678ad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4412a6ad0a62e89295f11289307a44d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_399d4c8ac2d03bbe8339ead7e56a12c4 = $(`<div id="html_399d4c8ac2d03bbe8339ead7e56a12c4" style="width: 100.0%; height: 100.0%;"><b>Мясновъ</b><br>shop: convenience</div>`)[0];
+                popup_4412a6ad0a62e89295f11289307a44d2.setContent(html_399d4c8ac2d03bbe8339ead7e56a12c4);
+            
+        
+
+        marker_0a79b531e817d6298411aef062492e55.bindPopup(popup_4412a6ad0a62e89295f11289307a44d2)
+        ;
+
+        
+    
+    
+                marker_0a79b531e817d6298411aef062492e55.setIcon(icon_22927230f52b917d3cca36054b5678ad);
+            
+    
+            var marker_d0f4c1e484cff81ce06cbd799d0ca76e = L.marker(
+                [55.7089954, 37.4831114],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_5505c8fe8b421395132521635bc2f06f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_165d94c475f99e4e2f2ca6a2fa1892ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ebcec74c3565367af583e5a779c66d1 = $(`<div id="html_5ebcec74c3565367af583e5a779c66d1" style="width: 100.0%; height: 100.0%;"><b>Отдохни</b><br>shop: alcohol</div>`)[0];
+                popup_165d94c475f99e4e2f2ca6a2fa1892ff.setContent(html_5ebcec74c3565367af583e5a779c66d1);
+            
+        
+
+        marker_d0f4c1e484cff81ce06cbd799d0ca76e.bindPopup(popup_165d94c475f99e4e2f2ca6a2fa1892ff)
+        ;
+
+        
+    
+    
+                marker_d0f4c1e484cff81ce06cbd799d0ca76e.setIcon(icon_5505c8fe8b421395132521635bc2f06f);
+            
+    
+            var marker_2f5a3e8dbda992852c8e2e1d0a5b3d19 = L.marker(
+                [55.7053862, 37.4792186],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_f76cde8296975a0f9c68a86c8f8a005b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6d983247c37d8f7995c0493150091dd8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_892864a4a765893c4737ef6098e44d2b = $(`<div id="html_892864a4a765893c4737ef6098e44d2b" style="width: 100.0%; height: 100.0%;"><b>Rostic's</b><br>фаст-фуд</div>`)[0];
+                popup_6d983247c37d8f7995c0493150091dd8.setContent(html_892864a4a765893c4737ef6098e44d2b);
+            
+        
+
+        marker_2f5a3e8dbda992852c8e2e1d0a5b3d19.bindPopup(popup_6d983247c37d8f7995c0493150091dd8)
+        ;
+
+        
+    
+    
+                marker_2f5a3e8dbda992852c8e2e1d0a5b3d19.setIcon(icon_f76cde8296975a0f9c68a86c8f8a005b);
+            
+    
+            var marker_3b56e8461668940056e3b8eb20b0dc8f = L.marker(
+                [55.7098638, 37.4747578],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_0d824c67b3f062c41a006ec959d702c0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_21abf6fb8d38f8e52ee566466fabe57f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d7ed45c84edc9c3c4f6a52ea5e79d80 = $(`<div id="html_0d7ed45c84edc9c3c4f6a52ea5e79d80" style="width: 100.0%; height: 100.0%;"><b>Столетов</b><br>аптека</div>`)[0];
+                popup_21abf6fb8d38f8e52ee566466fabe57f.setContent(html_0d7ed45c84edc9c3c4f6a52ea5e79d80);
+            
+        
+
+        marker_3b56e8461668940056e3b8eb20b0dc8f.bindPopup(popup_21abf6fb8d38f8e52ee566466fabe57f)
+        ;
+
+        
+    
+    
+                marker_3b56e8461668940056e3b8eb20b0dc8f.setIcon(icon_0d824c67b3f062c41a006ec959d702c0);
+            
+    
+            var marker_78d891907f532d7ca288f3598ac10e3a = L.marker(
+                [55.7096652, 37.4747471],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_05bf2961b939b0b57f96fbb178b218e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_84de5e69cad0d85215faa9f8f0526dfe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8624ef1505d65f849e8137dc9c0501c0 = $(`<div id="html_8624ef1505d65f849e8137dc9c0501c0" style="width: 100.0%; height: 100.0%;"><b>Аспект</b><br>amenity: driving_school</div>`)[0];
+                popup_84de5e69cad0d85215faa9f8f0526dfe.setContent(html_8624ef1505d65f849e8137dc9c0501c0);
+            
+        
+
+        marker_78d891907f532d7ca288f3598ac10e3a.bindPopup(popup_84de5e69cad0d85215faa9f8f0526dfe)
+        ;
+
+        
+    
+    
+                marker_78d891907f532d7ca288f3598ac10e3a.setIcon(icon_05bf2961b939b0b57f96fbb178b218e8);
+            
+    
+            var marker_86d5d81e1dbf6b4d7a544c8737082897 = L.marker(
+                [55.7096283, 37.4786022],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_0c495a5d98b331875ead2692526d8edb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fadd01c18b8ddf27f593325487e4c378 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebd6ae03ce6e436dfcc0bad311e1b672 = $(`<div id="html_ebd6ae03ce6e436dfcc0bad311e1b672" style="width: 100.0%; height: 100.0%;"><b>Fashion studio</b><br>shop: beauty</div>`)[0];
+                popup_fadd01c18b8ddf27f593325487e4c378.setContent(html_ebd6ae03ce6e436dfcc0bad311e1b672);
+            
+        
+
+        marker_86d5d81e1dbf6b4d7a544c8737082897.bindPopup(popup_fadd01c18b8ddf27f593325487e4c378)
+        ;
+
+        
+    
+    
+                marker_86d5d81e1dbf6b4d7a544c8737082897.setIcon(icon_0c495a5d98b331875ead2692526d8edb);
+            
+    
+            var marker_96a5455ce7dfa20c0718201c1fe93419 = L.marker(
+                [55.7086654, 37.4850135],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_aa40f47b6967bc9a206bb4bb6d3afc38 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a872066e511878c271267fd83a35a3cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e51f0273d67060bc8fe304824949cf6b = $(`<div id="html_e51f0273d67060bc8fe304824949cf6b" style="width: 100.0%; height: 100.0%;"><b>Горздрав</b><br>аптека</div>`)[0];
+                popup_a872066e511878c271267fd83a35a3cb.setContent(html_e51f0273d67060bc8fe304824949cf6b);
+            
+        
+
+        marker_96a5455ce7dfa20c0718201c1fe93419.bindPopup(popup_a872066e511878c271267fd83a35a3cb)
+        ;
+
+        
+    
+    
+                marker_96a5455ce7dfa20c0718201c1fe93419.setIcon(icon_aa40f47b6967bc9a206bb4bb6d3afc38);
+            
+    
+            var marker_078b7342962eb625cb3ad4c344a34f8c = L.marker(
+                [55.7033736, 37.4733336],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_da7a2374c6cee1c6c0406a322988f9db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8e025aba4c8a32492149dd03102d07c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8fb3c84b8ab4fb03fc400383f4fded9 = $(`<div id="html_e8fb3c84b8ab4fb03fc400383f4fded9" style="width: 100.0%; height: 100.0%;"><b>Фикспрайс</b><br>shop: variety_store</div>`)[0];
+                popup_8e025aba4c8a32492149dd03102d07c8.setContent(html_e8fb3c84b8ab4fb03fc400383f4fded9);
+            
+        
+
+        marker_078b7342962eb625cb3ad4c344a34f8c.bindPopup(popup_8e025aba4c8a32492149dd03102d07c8)
+        ;
+
+        
+    
+    
+                marker_078b7342962eb625cb3ad4c344a34f8c.setIcon(icon_da7a2374c6cee1c6c0406a322988f9db);
+            
+    
+            var marker_90129b65d72f16da4f160d23e7944f21 = L.marker(
+                [55.705103, 37.479335],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_df4d28b43dfe76f972c070a47a6e477a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f35c22478a9354373e0cca9f5ac23044 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fff2b97e9f9885de250310df1996b855 = $(`<div id="html_fff2b97e9f9885de250310df1996b855" style="width: 100.0%; height: 100.0%;"><b>Сбербанк</b><br>банк</div>`)[0];
+                popup_f35c22478a9354373e0cca9f5ac23044.setContent(html_fff2b97e9f9885de250310df1996b855);
+            
+        
+
+        marker_90129b65d72f16da4f160d23e7944f21.bindPopup(popup_f35c22478a9354373e0cca9f5ac23044)
+        ;
+
+        
+    
+    
+                marker_90129b65d72f16da4f160d23e7944f21.setIcon(icon_df4d28b43dfe76f972c070a47a6e477a);
+            
+    
+            var marker_5ca2cefd5d0a6cd7e64cb592c1f8bb10 = L.marker(
+                [55.7053642, 37.4784088],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_2678b2c6b0678e582b163c2952501792 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2bf18e7b4b6362b75ba1d1ab44e7d31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fdaef00338ceefba29d448bbd27fd10 = $(`<div id="html_1fdaef00338ceefba29d448bbd27fd10" style="width: 100.0%; height: 100.0%;"><b>ВкусВилл</b><br>shop: convenience</div>`)[0];
+                popup_d2bf18e7b4b6362b75ba1d1ab44e7d31.setContent(html_1fdaef00338ceefba29d448bbd27fd10);
+            
+        
+
+        marker_5ca2cefd5d0a6cd7e64cb592c1f8bb10.bindPopup(popup_d2bf18e7b4b6362b75ba1d1ab44e7d31)
+        ;
+
+        
+    
+    
+                marker_5ca2cefd5d0a6cd7e64cb592c1f8bb10.setIcon(icon_2678b2c6b0678e582b163c2952501792);
+            
+    
+            var marker_9ee04abef906c7fb25fcb5c70f1dd84c = L.marker(
+                [55.7067042, 37.4788535],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_ece034f7ce1c81fcb7a48e254db5094b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_416ede90de33da76d900353b9f560ab1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e41da8831496ae09e87a994c3029d630 = $(`<div id="html_e41da8831496ae09e87a994c3029d630" style="width: 100.0%; height: 100.0%;"><b>Ярче!</b><br>супермаркет</div>`)[0];
+                popup_416ede90de33da76d900353b9f560ab1.setContent(html_e41da8831496ae09e87a994c3029d630);
+            
+        
+
+        marker_9ee04abef906c7fb25fcb5c70f1dd84c.bindPopup(popup_416ede90de33da76d900353b9f560ab1)
+        ;
+
+        
+    
+    
+                marker_9ee04abef906c7fb25fcb5c70f1dd84c.setIcon(icon_ece034f7ce1c81fcb7a48e254db5094b);
+            
+    
+            var marker_eea34c61dd83d56e41fe025b71eea9b3 = L.marker(
+                [55.7066653, 37.4789694],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_2a0e7a670de4d86f3f17ecb3eaee854a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e47be3d7be9c4175576d3440998cceb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0df7ef3115d2eb398a6c5ba0954ab57 = $(`<div id="html_b0df7ef3115d2eb398a6c5ba0954ab57" style="width: 100.0%; height: 100.0%;"><b>Асна</b><br>аптека</div>`)[0];
+                popup_1e47be3d7be9c4175576d3440998cceb.setContent(html_b0df7ef3115d2eb398a6c5ba0954ab57);
+            
+        
+
+        marker_eea34c61dd83d56e41fe025b71eea9b3.bindPopup(popup_1e47be3d7be9c4175576d3440998cceb)
+        ;
+
+        
+    
+    
+                marker_eea34c61dd83d56e41fe025b71eea9b3.setIcon(icon_2a0e7a670de4d86f3f17ecb3eaee854a);
+            
+    
+            var marker_bd9a09f03217c0902b4c81d089e0b702 = L.marker(
+                [55.7088987, 37.4845445],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_add819fecc6fe195bada18fc3b2cc867 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f41a855d0aaee5c28863ab855286b62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_56c615a9c06f6aa10525088c6fc2583a = $(`<div id="html_56c615a9c06f6aa10525088c6fc2583a" style="width: 100.0%; height: 100.0%;"><b>Георгий-А</b><br>shop: car_parts</div>`)[0];
+                popup_1f41a855d0aaee5c28863ab855286b62.setContent(html_56c615a9c06f6aa10525088c6fc2583a);
+            
+        
+
+        marker_bd9a09f03217c0902b4c81d089e0b702.bindPopup(popup_1f41a855d0aaee5c28863ab855286b62)
+        ;
+
+        
+    
+    
+                marker_bd9a09f03217c0902b4c81d089e0b702.setIcon(icon_add819fecc6fe195bada18fc3b2cc867);
+            
+    
+            var marker_8ba0287e167744839b93dea3765e1d83 = L.marker(
+                [55.7050783, 37.4791074],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_e20c6d06fba92ac10eb34dd78623f8d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0ef9c222ccd4b687333d62dfa2377e9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3cff07d1577b0906c0bdcd42a36eaf5d = $(`<div id="html_3cff07d1577b0906c0bdcd42a36eaf5d" style="width: 100.0%; height: 100.0%;"><b>Счастливый взгляд</b><br>shop: optician</div>`)[0];
+                popup_0ef9c222ccd4b687333d62dfa2377e9e.setContent(html_3cff07d1577b0906c0bdcd42a36eaf5d);
+            
+        
+
+        marker_8ba0287e167744839b93dea3765e1d83.bindPopup(popup_0ef9c222ccd4b687333d62dfa2377e9e)
+        ;
+
+        
+    
+    
+                marker_8ba0287e167744839b93dea3765e1d83.setIcon(icon_e20c6d06fba92ac10eb34dd78623f8d3);
+            
+    
+            var marker_dd9177768ea34f075a130948a26981f5 = L.marker(
+                [55.70464, 37.476688],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_726609db5af35a7ef87891bc02f1cd2a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_31931848072e126326599b49c30083ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1eb491fe6baeba171be02c5e06a93e8a = $(`<div id="html_1eb491fe6baeba171be02c5e06a93e8a" style="width: 100.0%; height: 100.0%;"><b>Столички</b><br>аптека</div>`)[0];
+                popup_31931848072e126326599b49c30083ff.setContent(html_1eb491fe6baeba171be02c5e06a93e8a);
+            
+        
+
+        marker_dd9177768ea34f075a130948a26981f5.bindPopup(popup_31931848072e126326599b49c30083ff)
+        ;
+
+        
+    
+    
+                marker_dd9177768ea34f075a130948a26981f5.setIcon(icon_726609db5af35a7ef87891bc02f1cd2a);
+            
+    
+            var marker_e32ce3cf612fa4591fce2ac1218ac7fe = L.marker(
+                [55.7054428, 37.4793541],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_88c2c76eb8deca2e7f1296de28d6b42e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8cc7630741458ac954ad9b95cc03f6f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df65019d9edfcc0f255da7554cf42bc1 = $(`<div id="html_df65019d9edfcc0f255da7554cf42bc1" style="width: 100.0%; height: 100.0%;"><b>МТС</b><br>shop: mobile_phone</div>`)[0];
+                popup_b8cc7630741458ac954ad9b95cc03f6f.setContent(html_df65019d9edfcc0f255da7554cf42bc1);
+            
+        
+
+        marker_e32ce3cf612fa4591fce2ac1218ac7fe.bindPopup(popup_b8cc7630741458ac954ad9b95cc03f6f)
+        ;
+
+        
+    
+    
+                marker_e32ce3cf612fa4591fce2ac1218ac7fe.setIcon(icon_88c2c76eb8deca2e7f1296de28d6b42e);
+            
+    
+            var marker_2eb7f7d86e1b9bc23a4e1180099445f8 = L.marker(
+                [55.7090561, 37.4829403],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_e2915ece2e9e336f33a7cb4981cf4e16 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bfef59c94ba41c557084af7a92ec3e97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77ca4685632c6813c3c240628f86b782 = $(`<div id="html_77ca4685632c6813c3c240628f86b782" style="width: 100.0%; height: 100.0%;"><b>Ароматный мир</b><br>shop: alcohol</div>`)[0];
+                popup_bfef59c94ba41c557084af7a92ec3e97.setContent(html_77ca4685632c6813c3c240628f86b782);
+            
+        
+
+        marker_2eb7f7d86e1b9bc23a4e1180099445f8.bindPopup(popup_bfef59c94ba41c557084af7a92ec3e97)
+        ;
+
+        
+    
+    
+                marker_2eb7f7d86e1b9bc23a4e1180099445f8.setIcon(icon_e2915ece2e9e336f33a7cb4981cf4e16);
+            
+    
+            var marker_e1a4303820e1c6a8b078c270c2f3547e = L.marker(
+                [55.7085, 37.4829322],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_cb0352f3745286cc69232ca95c74afc3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_34f47b86424e11cda7e0bd035d303b20 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d39635198ad4b7858be9105dd6638f1 = $(`<div id="html_7d39635198ad4b7858be9105dd6638f1" style="width: 100.0%; height: 100.0%;"><b>Икорный</b><br>shop: seafood</div>`)[0];
+                popup_34f47b86424e11cda7e0bd035d303b20.setContent(html_7d39635198ad4b7858be9105dd6638f1);
+            
+        
+
+        marker_e1a4303820e1c6a8b078c270c2f3547e.bindPopup(popup_34f47b86424e11cda7e0bd035d303b20)
+        ;
+
+        
+    
+    
+                marker_e1a4303820e1c6a8b078c270c2f3547e.setIcon(icon_cb0352f3745286cc69232ca95c74afc3);
+            
+    
+            var marker_adbf9cd7452464ce97fd0f168f8b76a6 = L.marker(
+                [55.708633, 37.48283],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_76463c23d343c4b761571d87ba69d223 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f7150a7767b161ea476b97f6b3101c32 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_497114569ea9d6700d67c96b1157dec1 = $(`<div id="html_497114569ea9d6700d67c96b1157dec1" style="width: 100.0%; height: 100.0%;"><b>Диана</b><br>shop: dry_cleaning</div>`)[0];
+                popup_f7150a7767b161ea476b97f6b3101c32.setContent(html_497114569ea9d6700d67c96b1157dec1);
+            
+        
+
+        marker_adbf9cd7452464ce97fd0f168f8b76a6.bindPopup(popup_f7150a7767b161ea476b97f6b3101c32)
+        ;
+
+        
+    
+    
+                marker_adbf9cd7452464ce97fd0f168f8b76a6.setIcon(icon_76463c23d343c4b761571d87ba69d223);
+            
+    
+            var marker_54712daff7f3d55fc1d8471714425e53 = L.marker(
+                [55.7078964, 37.4796191],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_bf37ff3e7c88fbf42c6b42e313cd29e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c8da13b362f0903a725cc164de9d0966 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e6ad305c8cdc8498aeee991be731505 = $(`<div id="html_8e6ad305c8cdc8498aeee991be731505" style="width: 100.0%; height: 100.0%;"><b>Аракс</b><br>shop: beauty</div>`)[0];
+                popup_c8da13b362f0903a725cc164de9d0966.setContent(html_8e6ad305c8cdc8498aeee991be731505);
+            
+        
+
+        marker_54712daff7f3d55fc1d8471714425e53.bindPopup(popup_c8da13b362f0903a725cc164de9d0966)
+        ;
+
+        
+    
+    
+                marker_54712daff7f3d55fc1d8471714425e53.setIcon(icon_bf37ff3e7c88fbf42c6b42e313cd29e8);
+            
+    
+            var marker_3f6bdcd0611dba9a3f325c5483980c2a = L.marker(
+                [55.7094909, 37.4746258],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_727ee861c86185b3aa4542a73d1ef85f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08cba49ba9cab98e4ed434da9ee9f3bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5072054ef71097125c4d1294824d787b = $(`<div id="html_5072054ef71097125c4d1294824d787b" style="width: 100.0%; height: 100.0%;"><b>Бим</b><br>shop: convenience</div>`)[0];
+                popup_08cba49ba9cab98e4ed434da9ee9f3bc.setContent(html_5072054ef71097125c4d1294824d787b);
+            
+        
+
+        marker_3f6bdcd0611dba9a3f325c5483980c2a.bindPopup(popup_08cba49ba9cab98e4ed434da9ee9f3bc)
+        ;
+
+        
+    
+    
+                marker_3f6bdcd0611dba9a3f325c5483980c2a.setIcon(icon_727ee861c86185b3aa4542a73d1ef85f);
+            
+    
+            var marker_c90e68affff289f56063f0bc6c806499 = L.marker(
+                [55.7078808, 37.4815934],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_e813c58d197e4759051625bb0f900ce5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ed5cd088bd2d61f6391f13d3b8b0b920 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19d63841045af343ca1c2e182cd2973e = $(`<div id="html_19d63841045af343ca1c2e182cd2973e" style="width: 100.0%; height: 100.0%;"><b>Красное&Белое</b><br>shop: alcohol</div>`)[0];
+                popup_ed5cd088bd2d61f6391f13d3b8b0b920.setContent(html_19d63841045af343ca1c2e182cd2973e);
+            
+        
+
+        marker_c90e68affff289f56063f0bc6c806499.bindPopup(popup_ed5cd088bd2d61f6391f13d3b8b0b920)
+        ;
+
+        
+    
+    
+                marker_c90e68affff289f56063f0bc6c806499.setIcon(icon_e813c58d197e4759051625bb0f900ce5);
+            
+    
+            var marker_b39beb130a93bca3726540d1ae69b710 = L.marker(
+                [55.708044, 37.47889],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_3c47427cfffa4414c4d63b474b77f6c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c813c2eabfe3b275f9e908b78c0c9b80 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5bc3c23eea5ba5f816cae0e8f81151f1 = $(`<div id="html_5bc3c23eea5ba5f816cae0e8f81151f1" style="width: 100.0%; height: 100.0%;"><b>Винлаб</b><br>shop: alcohol</div>`)[0];
+                popup_c813c2eabfe3b275f9e908b78c0c9b80.setContent(html_5bc3c23eea5ba5f816cae0e8f81151f1);
+            
+        
+
+        marker_b39beb130a93bca3726540d1ae69b710.bindPopup(popup_c813c2eabfe3b275f9e908b78c0c9b80)
+        ;
+
+        
+    
+    
+                marker_b39beb130a93bca3726540d1ae69b710.setIcon(icon_3c47427cfffa4414c4d63b474b77f6c1);
+            
+    
+            var marker_3fe80c7594076206a72773dcd1553e7c = L.marker(
+                [55.7054594, 37.4789277],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_e384548ab9a0db658f672e52f0f591ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_95c005a5daacf404114fcc7907f27293 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12e4a46621131b36349910bbb9df1ffa = $(`<div id="html_12e4a46621131b36349910bbb9df1ffa" style="width: 100.0%; height: 100.0%;"><b>BetBoom</b><br>shop: bookmaker</div>`)[0];
+                popup_95c005a5daacf404114fcc7907f27293.setContent(html_12e4a46621131b36349910bbb9df1ffa);
+            
+        
+
+        marker_3fe80c7594076206a72773dcd1553e7c.bindPopup(popup_95c005a5daacf404114fcc7907f27293)
+        ;
+
+        
+    
+    
+                marker_3fe80c7594076206a72773dcd1553e7c.setIcon(icon_e384548ab9a0db658f672e52f0f591ac);
+            
+    
+            var marker_5111a22f34a3864ce31cd47f9f7b8ac3 = L.marker(
+                [55.708503, 37.4830047],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_4fb5c43b3e037f171ea33a06468d9f5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c50ec942966dc8d3efcfcdcbcb1858c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_180025642cfa5c3d56c0df80bbd3e72d = $(`<div id="html_180025642cfa5c3d56c0df80bbd3e72d" style="width: 100.0%; height: 100.0%;"><b>KDL</b><br>amenity: doctors</div>`)[0];
+                popup_c50ec942966dc8d3efcfcdcbcb1858c4.setContent(html_180025642cfa5c3d56c0df80bbd3e72d);
+            
+        
+
+        marker_5111a22f34a3864ce31cd47f9f7b8ac3.bindPopup(popup_c50ec942966dc8d3efcfcdcbcb1858c4)
+        ;
+
+        
+    
+    
+                marker_5111a22f34a3864ce31cd47f9f7b8ac3.setIcon(icon_4fb5c43b3e037f171ea33a06468d9f5a);
+            
+    
+            var marker_a37d2ceb3dc1e2cade82681ac79bcc34 = L.marker(
+                [55.7055788, 37.4794533],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_dfb1cee29b1042d6ab611b0cb5d05121 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_74ab4e1788165d5eef6dbb16e79ff9fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9df4466fee5315e0f0d8baa23fceca4b = $(`<div id="html_9df4466fee5315e0f0d8baa23fceca4b" style="width: 100.0%; height: 100.0%;"><b>Юнистрим</b><br>amenity: money_transfer</div>`)[0];
+                popup_74ab4e1788165d5eef6dbb16e79ff9fb.setContent(html_9df4466fee5315e0f0d8baa23fceca4b);
+            
+        
+
+        marker_a37d2ceb3dc1e2cade82681ac79bcc34.bindPopup(popup_74ab4e1788165d5eef6dbb16e79ff9fb)
+        ;
+
+        
+    
+    
+                marker_a37d2ceb3dc1e2cade82681ac79bcc34.setIcon(icon_dfb1cee29b1042d6ab611b0cb5d05121);
+            
+    
+            var marker_e37293e1ad491f5db0a5760fb5ab2f1f = L.marker(
+                [55.7072699, 37.4821624],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_2a46b82545c49a5e8c7efd296c4dfcd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7df06fba92fa02562a202747c832c9b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5eaca8d74d0d775143449c33e184c605 = $(`<div id="html_5eaca8d74d0d775143449c33e184c605" style="width: 100.0%; height: 100.0%;"><b>Горлаб</b><br>amenity: doctors</div>`)[0];
+                popup_7df06fba92fa02562a202747c832c9b5.setContent(html_5eaca8d74d0d775143449c33e184c605);
+            
+        
+
+        marker_e37293e1ad491f5db0a5760fb5ab2f1f.bindPopup(popup_7df06fba92fa02562a202747c832c9b5)
+        ;
+
+        
+    
+    
+                marker_e37293e1ad491f5db0a5760fb5ab2f1f.setIcon(icon_2a46b82545c49a5e8c7efd296c4dfcd3);
+            
+    
+            var marker_0c4c069b56f92ee92037cedc582400e7 = L.marker(
+                [55.7095412, 37.4746818],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_d48c1ebd96630561980ccf1aaf602401 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e1cb297e97c146f0c07ba8222993472 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_10cce4a02323643707b3b355aaf8c0e7 = $(`<div id="html_10cce4a02323643707b3b355aaf8c0e7" style="width: 100.0%; height: 100.0%;"><b>Линзы тут</b><br>amenity: vending_machine</div>`)[0];
+                popup_2e1cb297e97c146f0c07ba8222993472.setContent(html_10cce4a02323643707b3b355aaf8c0e7);
+            
+        
+
+        marker_0c4c069b56f92ee92037cedc582400e7.bindPopup(popup_2e1cb297e97c146f0c07ba8222993472)
+        ;
+
+        
+    
+    
+                marker_0c4c069b56f92ee92037cedc582400e7.setIcon(icon_d48c1ebd96630561980ccf1aaf602401);
+            
+    
+            var marker_16201a2c6b2236086a315656adf9a904 = L.marker(
+                [55.7055354, 37.4794228],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_fa59697685ff850124fd1bf45bd5a718 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_decc9bcd8f3e65c110b4d0c64a2eac5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a7f84b8d0b28cc2fbba97f142d497007 = $(`<div id="html_a7f84b8d0b28cc2fbba97f142d497007" style="width: 100.0%; height: 100.0%;"><b>ВсеИнструменты.ру</b><br>shop: power_tools</div>`)[0];
+                popup_decc9bcd8f3e65c110b4d0c64a2eac5f.setContent(html_a7f84b8d0b28cc2fbba97f142d497007);
+            
+        
+
+        marker_16201a2c6b2236086a315656adf9a904.bindPopup(popup_decc9bcd8f3e65c110b4d0c64a2eac5f)
+        ;
+
+        
+    
+    
+                marker_16201a2c6b2236086a315656adf9a904.setIcon(icon_fa59697685ff850124fd1bf45bd5a718);
+            
+    
+            var marker_32fc27bac5dd25dda9554a44f606dac0 = L.marker(
+                [55.7078743, 37.4736196],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_171610f2aa7a9652087a7899e24c0a60 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_69ba9f702d7cbb31fa990fba93c39fd5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4faf5ea0c4d979aed40f38d31e8e0ebc = $(`<div id="html_4faf5ea0c4d979aed40f38d31e8e0ebc" style="width: 100.0%; height: 100.0%;"><b>Sokolov</b><br>shop: jewelry</div>`)[0];
+                popup_69ba9f702d7cbb31fa990fba93c39fd5.setContent(html_4faf5ea0c4d979aed40f38d31e8e0ebc);
+            
+        
+
+        marker_32fc27bac5dd25dda9554a44f606dac0.bindPopup(popup_69ba9f702d7cbb31fa990fba93c39fd5)
+        ;
+
+        
+    
+    
+                marker_32fc27bac5dd25dda9554a44f606dac0.setIcon(icon_171610f2aa7a9652087a7899e24c0a60);
+            
+    
+            var marker_17a7266df5a0398a2e1394eb5c979dc4 = L.marker(
+                [55.7082585, 37.4842706],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_103aed814fbd8d25d83484e5cce0f3f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_de9bda7c33d7df5ba60178c72da350e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b838db239a88bda71568bda7b511858 = $(`<div id="html_8b838db239a88bda71568bda7b511858" style="width: 100.0%; height: 100.0%;"><b>Авито</b><br>shop: outpost</div>`)[0];
+                popup_de9bda7c33d7df5ba60178c72da350e0.setContent(html_8b838db239a88bda71568bda7b511858);
+            
+        
+
+        marker_17a7266df5a0398a2e1394eb5c979dc4.bindPopup(popup_de9bda7c33d7df5ba60178c72da350e0)
+        ;
+
+        
+    
+    
+                marker_17a7266df5a0398a2e1394eb5c979dc4.setIcon(icon_103aed814fbd8d25d83484e5cce0f3f9);
+            
+    
+            var marker_6a7911de6dff26c92fffff344e66dd11 = L.marker(
+                [55.7051447, 37.4791572],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_86419da59d99de00e326051c1faf8170 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cef6a100d1f763d742c1654697585959 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_15e67417a5ba43b6adff91d2fd84770d = $(`<div id="html_15e67417a5ba43b6adff91d2fd84770d" style="width: 100.0%; height: 100.0%;"><b>Перекрёсток</b><br>супермаркет</div>`)[0];
+                popup_cef6a100d1f763d742c1654697585959.setContent(html_15e67417a5ba43b6adff91d2fd84770d);
+            
+        
+
+        marker_6a7911de6dff26c92fffff344e66dd11.bindPopup(popup_cef6a100d1f763d742c1654697585959)
+        ;
+
+        
+    
+    
+                marker_6a7911de6dff26c92fffff344e66dd11.setIcon(icon_86419da59d99de00e326051c1faf8170);
+            
+    
+            var marker_ccee3f3a3801281c2ebfb6a67ecc4ecd = L.marker(
+                [55.7047702, 37.485719],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_01a859bbdae9a9a6cf76d770fb2b643e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58f1557fb3cda21700583208a6a66b54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_712fb6ba2e65e6b837a2fd4bc9b171d8 = $(`<div id="html_712fb6ba2e65e6b837a2fd4bc9b171d8" style="width: 100.0%; height: 100.0%;"><b>Академия гимнастики Голоцуцкова Антона</b><br>amenity: training</div>`)[0];
+                popup_58f1557fb3cda21700583208a6a66b54.setContent(html_712fb6ba2e65e6b837a2fd4bc9b171d8);
+            
+        
+
+        marker_ccee3f3a3801281c2ebfb6a67ecc4ecd.bindPopup(popup_58f1557fb3cda21700583208a6a66b54)
+        ;
+
+        
+    
+    
+                marker_ccee3f3a3801281c2ebfb6a67ecc4ecd.setIcon(icon_01a859bbdae9a9a6cf76d770fb2b643e);
+            
+    
+            var marker_b798f96b0b4f12155b569995aa9801a8 = L.marker(
+                [55.707761, 37.4732977],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_c1467b90e1466bc63387745e5f7bcba5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f386afc5d343114a54bffb52a2f3985d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_795bd9c0d366a433646dc4b9a889bf04 = $(`<div id="html_795bd9c0d366a433646dc4b9a889bf04" style="width: 100.0%; height: 100.0%;"><b>Гермес</b><br>ресторан</div>`)[0];
+                popup_f386afc5d343114a54bffb52a2f3985d.setContent(html_795bd9c0d366a433646dc4b9a889bf04);
+            
+        
+
+        marker_b798f96b0b4f12155b569995aa9801a8.bindPopup(popup_f386afc5d343114a54bffb52a2f3985d)
+        ;
+
+        
+    
+    
+                marker_b798f96b0b4f12155b569995aa9801a8.setIcon(icon_c1467b90e1466bc63387745e5f7bcba5);
+            
+    
+            var marker_bcb424e91a69ceeacf3d224d4d462a2e = L.marker(
+                [55.7077595, 37.4734855],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_02c2df1306ec20c0725773b4bcb794ef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f635b4f284bd1dec94065767eff445b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd4444acae48a46591faa4c1c30f8693 = $(`<div id="html_cd4444acae48a46591faa4c1c30f8693" style="width: 100.0%; height: 100.0%;"><b>Дринкит</b><br>кафе</div>`)[0];
+                popup_5f635b4f284bd1dec94065767eff445b.setContent(html_cd4444acae48a46591faa4c1c30f8693);
+            
+        
+
+        marker_bcb424e91a69ceeacf3d224d4d462a2e.bindPopup(popup_5f635b4f284bd1dec94065767eff445b)
+        ;
+
+        
+    
+    
+                marker_bcb424e91a69ceeacf3d224d4d462a2e.setIcon(icon_02c2df1306ec20c0725773b4bcb794ef);
+            
+    
+            var marker_2e2a57b16ab868030782eecf2b54c1c4 = L.marker(
+                [55.70786214999999, 37.473333000000004],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_8d4d2a74bb25f27d6e53135f28b5452a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_35815d75a685d4505ca1e5de80ffdf42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b63ec3fb6cae2570808ffbef04761686 = $(`<div id="html_b63ec3fb6cae2570808ffbef04761686" style="width: 100.0%; height: 100.0%;"><b>Место встречи Планета</b><br>ТЦ</div>`)[0];
+                popup_35815d75a685d4505ca1e5de80ffdf42.setContent(html_b63ec3fb6cae2570808ffbef04761686);
+            
+        
+
+        marker_2e2a57b16ab868030782eecf2b54c1c4.bindPopup(popup_35815d75a685d4505ca1e5de80ffdf42)
+        ;
+
+        
+    
+    
+                marker_2e2a57b16ab868030782eecf2b54c1c4.setIcon(icon_8d4d2a74bb25f27d6e53135f28b5452a);
+            
+    
+            var marker_854bd3ae1ad2acc3a5bba8de3d4451d1 = L.marker(
+                [55.709208115471704, 37.47283036085536],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_180739052fd8f254e974084f6a9dd71d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_91d2845284d1c3a52d3f1f14e38277d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1223997afffe38e9187c255850b9fd8 = $(`<div id="html_f1223997afffe38e9187c255850b9fd8" style="width: 100.0%; height: 100.0%;"><b>Сквер им. Анны Герман</b><br>парк</div>`)[0];
+                popup_91d2845284d1c3a52d3f1f14e38277d4.setContent(html_f1223997afffe38e9187c255850b9fd8);
+            
+        
+
+        marker_854bd3ae1ad2acc3a5bba8de3d4451d1.bindPopup(popup_91d2845284d1c3a52d3f1f14e38277d4)
+        ;
+
+        
+    
+    
+                marker_854bd3ae1ad2acc3a5bba8de3d4451d1.setIcon(icon_180739052fd8f254e974084f6a9dd71d);
+            
+    
+            var marker_9f27d1c19b0fe8ab7e242c03750a0966 = L.marker(
+                [55.70682492666312, 37.474261058305416],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_79e587c03cde543ee1055121884fd133 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6a9ad51ab651fdabed715bd10af581e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb5ab7ee240fb025ca3c0fc07bbb0417 = $(`<div id="html_fb5ab7ee240fb025ca3c0fc07bbb0417" style="width: 100.0%; height: 100.0%;"><b>Школа № 814. Учебный корпус № 1</b><br>школа</div>`)[0];
+                popup_d6a9ad51ab651fdabed715bd10af581e.setContent(html_fb5ab7ee240fb025ca3c0fc07bbb0417);
+            
+        
+
+        marker_9f27d1c19b0fe8ab7e242c03750a0966.bindPopup(popup_d6a9ad51ab651fdabed715bd10af581e)
+        ;
+
+        
+    
+    
+                marker_9f27d1c19b0fe8ab7e242c03750a0966.setIcon(icon_79e587c03cde543ee1055121884fd133);
+            
+    
+            var marker_d1e9e1607ede3f2d79695412de662e04 = L.marker(
+                [55.70536538126036, 37.47913069719363],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_d61d9677932dfedb954533220e818f99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a493fbb29b9acd3d4efa9f81d4b84f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61679b74b6602b957c9ea8df099a14ca = $(`<div id="html_61679b74b6602b957c9ea8df099a14ca" style="width: 100.0%; height: 100.0%;"><b>Торговый центр "Тук-Тук"</b><br>ТЦ</div>`)[0];
+                popup_8a493fbb29b9acd3d4efa9f81d4b84f5.setContent(html_61679b74b6602b957c9ea8df099a14ca);
+            
+        
+
+        marker_d1e9e1607ede3f2d79695412de662e04.bindPopup(popup_8a493fbb29b9acd3d4efa9f81d4b84f5)
+        ;
+
+        
+    
+    
+                marker_d1e9e1607ede3f2d79695412de662e04.setIcon(icon_d61d9677932dfedb954533220e818f99);
+            
+    
+            var marker_85f3b839939a5213652ce12c26809f9b = L.marker(
+                [55.708095993832686, 37.475534848620505],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_03faf924ac5e9e55a98227d0630d60a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c753d3f0ad121a66f2446b00f0642ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd8913fea845437c42a6cfbe1bc43399 = $(`<div id="html_fd8913fea845437c42a6cfbe1bc43399" style="width: 100.0%; height: 100.0%;"><b>Школа №815</b><br>школа</div>`)[0];
+                popup_4c753d3f0ad121a66f2446b00f0642ee.setContent(html_fd8913fea845437c42a6cfbe1bc43399);
+            
+        
+
+        marker_85f3b839939a5213652ce12c26809f9b.bindPopup(popup_4c753d3f0ad121a66f2446b00f0642ee)
+        ;
+
+        
+    
+    
+                marker_85f3b839939a5213652ce12c26809f9b.setIcon(icon_03faf924ac5e9e55a98227d0630d60a1);
+            
+    
+            var marker_d43e43941e969b64142cc32a484876e7 = L.marker(
+                [55.70795069148613, 37.47580415999555],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_ca29e91839e6bfccf3207e79be1ff04d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6f8439df76c702f72f8f56542f850d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ae10a8c9b6e41dd1368fa68412eac02 = $(`<div id="html_6ae10a8c9b6e41dd1368fa68412eac02" style="width: 100.0%; height: 100.0%;"><b>ГБОУ школа № 814 Учебный корпус 2</b><br>школа</div>`)[0];
+                popup_c6f8439df76c702f72f8f56542f850d9.setContent(html_6ae10a8c9b6e41dd1368fa68412eac02);
+            
+        
+
+        marker_d43e43941e969b64142cc32a484876e7.bindPopup(popup_c6f8439df76c702f72f8f56542f850d9)
+        ;
+
+        
+    
+    
+                marker_d43e43941e969b64142cc32a484876e7.setIcon(icon_ca29e91839e6bfccf3207e79be1ff04d);
+            
+    
+            var marker_9b0a6d8850c5b6e3534d1a1b44437c32 = L.marker(
+                [55.70470094529467, 37.480314959730926],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_0d8e1d1f5d31f1874a698d5c581f8036 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6251958c37c17ef3891d2b0234a89e34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9362ff309bcfaa7ff283260b72fbb86 = $(`<div id="html_c9362ff309bcfaa7ff283260b72fbb86" style="width: 100.0%; height: 100.0%;"><b>Московские ярмарки</b><br>amenity: marketplace</div>`)[0];
+                popup_6251958c37c17ef3891d2b0234a89e34.setContent(html_c9362ff309bcfaa7ff283260b72fbb86);
+            
+        
+
+        marker_9b0a6d8850c5b6e3534d1a1b44437c32.bindPopup(popup_6251958c37c17ef3891d2b0234a89e34)
+        ;
+
+        
+    
+    
+                marker_9b0a6d8850c5b6e3534d1a1b44437c32.setIcon(icon_0d8e1d1f5d31f1874a698d5c581f8036);
+            
+    
+            var marker_44e65b2ef93825e5fc468e2cc867f102 = L.marker(
+                [44.0508339, 43.0625745],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_23ed6ffa5e620694f1033262375e4741 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb3c4ecfc063def391056ee657679d84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ca40dfb92cfc4a133b1115aea82bd4f = $(`<div id="html_2ca40dfb92cfc4a133b1115aea82bd4f" style="width: 100.0%; height: 100.0%;">🚀 СТАРТ</div>`)[0];
+                popup_fb3c4ecfc063def391056ee657679d84.setContent(html_2ca40dfb92cfc4a133b1115aea82bd4f);
+            
+        
+
+        marker_44e65b2ef93825e5fc468e2cc867f102.bindPopup(popup_fb3c4ecfc063def391056ee657679d84)
+        ;
+
+        
+    
+    
+                marker_44e65b2ef93825e5fc468e2cc867f102.setIcon(icon_23ed6ffa5e620694f1033262375e4741);
+            
+    
+            var marker_2d7096fb3cf4624a1f11041b51264772 = L.marker(
+                [57.9143722, 60.1384368],
+                {
+}
+            ).addTo(map_2f91f4ee971cbdeed94a45d46a099069);
+        
+    
+            var icon_a0439d3f1ca71ec59e88c3c124282fb8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag-checkered",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d00f23f4ce63b301cf8475b64ff808a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1098ca44ce77c0afbed67164c6efd4a4 = $(`<div id="html_1098ca44ce77c0afbed67164c6efd4a4" style="width: 100.0%; height: 100.0%;">🏁 ФИНИШ</div>`)[0];
+                popup_7d00f23f4ce63b301cf8475b64ff808a.setContent(html_1098ca44ce77c0afbed67164c6efd4a4);
+            
+        
+
+        marker_2d7096fb3cf4624a1f11041b51264772.bindPopup(popup_7d00f23f4ce63b301cf8475b64ff808a)
+        ;
+
+        
+    
+    
+                marker_2d7096fb3cf4624a1f11041b51264772.setIcon(icon_a0439d3f1ca71ec59e88c3c124282fb8);
+            
+</script>
+</html>
